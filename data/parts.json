@@ -51,5 +51,7 @@
 {"markers":["quest"],"category":"Board","name":"v2.1 and v2.3 chip boards, WAS, Lucky","notes":"The factory boards over the original run.","sources":["questpbn"]},
 {"markers":["quest"],"category":"Feedneck","name":"FEP Headlock","notes":"Replaces just the clamp, not the whole neck.","sources":["questpbn"]},
 {"markers":["quest"],"category":"Trigger","name":"Critical trigger","notes":"","sources":["questpbn"]},
-{"markers":["macdev"],"category":"Board","name":"MacDev Droid board","notes":"Current replacement board for the Droid, Cyborg 06 and Cyborg 07, with MilitiaSoft V5.","sources":["mdboard"]}
+{"markers":["macdev"],"category":"Board","name":"MacDev Droid board","notes":"Current replacement board for the Droid, Cyborg 06 and Cyborg 07, with MilitiaSoft V5.","sources":["mdboard"]},
+{"markers":["dm"],"category":"Board","name":"Airtech Gun 12, Gen-E Gun 20 LED and LCD, Egi LED","notes":"Gun 12 switch board about 15–17 bps; Gun 20 LED with 4 DIP switches for dwell and rate, 25+ bps; LCD boards from 2002 adjust front and back pulse dwell; Egi LED board on the gen 1 NYX.","sources":["mtx"]},
+{"markers":["dm"],"category":"Bolt","name":"Aardvark red and blue kits (Image-II)","notes":"Aardvark's second-generation drivetrain, licensed to Gen-E as the standard black Image-II bolt kit.","sources":["mtx"]}
 ]}
