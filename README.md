@@ -1,6 +1,6 @@
 # Electro mill pattern archive, 1997–2006
 
-A community reference for the milling patterns on late-1990s and early-2000s electronic paintball markers. It covers Bob Long Intimidators, WDP Angels, AKA Vikings and Excaliburs, Smart Parts Shockers, Planet Eclipse Egos (05/06), Dye DMs, FEP Quests, Alien markers and MacDevs. For each pattern it records the years, who milled it, how many were made, how sure we are of that number, and photos. A second view covers DIY mods, aftermarket parts and full seal lists with metric alternates.
+A community reference for the milling patterns on late-1990s and early-2000s electronic paintball markers. It covers Bob Long Intimidators, WDP Angels, AKA Vikings and Excaliburs, Smart Parts Shockers, Planet Eclipse Egos (05/06), Dye DMs, ICD Bushmasters, BKOs, Freestyles and ProMasters, FEP Quests, Alien markers and MacDevs. For each pattern it records the years, who milled it, how many were made, how sure we are of that number, and photos. A second view covers DIY mods, aftermarket parts and full seal lists with metric alternates. A third view groups entries by team or private-label company (Dynasty, Shocktech, Warped Sportz and others) across every marker; a team gets its own section once it has three or more entries.
 
 The forums where this was documented are closing down one by one. This archive keeps the information in one place that anyone can read, correct and add to.
 

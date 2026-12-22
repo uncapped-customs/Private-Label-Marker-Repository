@@ -47,10 +47,22 @@ function renderMods(t){
   return `<section id="${k}-mods"><div class="mh"><h2>${l}: mods &amp; parts</h2></div><h3>DIY mods &amp; how-tos</h3>${xtbl(rows)}<h3>Aftermarket parts catalog</h3>${ptbl(parts)}<h3>Seal list</h3>${stbl(seals)}</section>`;
  }).join('')||'<div class="empty">Nothing matches.</div>';
 }
+
+// Teams and private-label companies, matched on pattern name and "milled by". Only groups with 3+ entries get a section.
+const GROUPS=[['San Diego Dynasty',/Dynasty/],['Russian Legion',/Russian Legion/],['Ripper / Jim Eaton',/Ripper|Eaton/],['Dye',d=>/^Dye\b/.test(d.by)],['Warped Sportz (Dark)',d=>/Warped Sportz/.test(d.by)],['Adrenalin',/Adrenalin/],['Cobra',/Cobra|Mamba/],['Lasoya',/Lasoya/],['Impact',/Impact/],['Shocktech',/Shocktech/],['Ironmen',/Ironmen/],['Team Strange',/Strange/],['FreeFlow',/free ?flow/i],['XSV',d=>/XSV/.test(d.by)],['Destructive Customs',/Destructive Customs|\bDC\b/],['JMJ Concepts',/JMJ/],['Dan Bonebrake',/Bonebrake/],['Toxic',/Toxic/],['Naughty Dogs',/Naughty Dogs/],['Hybrid Technologies',/Hybrid/],['Ton Ton Flinguers',/Ton ?Ton/],['Octane',/Octane/],['Nasty',/Nasty/],["Pev's Paintball",/Pev's/],['Ground Zero',/\bGZ\b|Ground Zero/],['Element',/Element/],['Highlander (Action Pursuit)',/Highlander/],['Immortal (OTE)',/Immortal/],['Planet Eclipse private labels',d=>/Planet Eclipse for /.test(d.by)]];
+const inGroup=(g,d)=>typeof g[1]==='function'?g[1](d):g[1].test(d.n+' '+d.by);
+let teams=false;
+function renderTeams(t){
+ const hit=d=>(!t||[d.n,d.y,d.by,d.note,d.q].join(' ').toLowerCase().includes(t))&&(!rareOnly||d.r)&&(cur=='all'||d.m==cur);
+ const lab=d=>({...d,n:d.m=='aka'?d.n:mname(d.m)+' · '+d.n});
+ const secs=GROUPS.map(g=>[g[0],D.filter(d=>inGroup(g,d))]).filter(([,a])=>a.length>2).map(([n,a])=>[n,a.length,a.filter(hit)]).filter(([,,a])=>a.length).sort((x,y)=>y[1]-x[1]);
+ out.innerHTML=secs.map(([n,c,a])=>`<section><div class="mh"><h2>${esc(n)}</h2><p>${c} entries across the archive${a.length<c?`, ${a.length} shown`:''}.</p></div>${tbl(a.map(lab))}</section>`).join('')||'<div class="empty">Nothing matches.</div>';
+}
 function render(){
  const t=term.toLowerCase();
  rb.hidden=mods;
  if(mods) return renderMods(t);
+ if(teams) return renderTeams(t);
  const hit=d=>!t||[d.n,d.y,d.by,d.note,d.q].join(' ').toLowerCase().includes(t);
  out.innerHTML=M.filter(x=>cur=='all'||x[0]==cur).map(([k,l,desc])=>{
   const all=D.filter(d=>d.m==k&&hit(d));
@@ -61,7 +73,7 @@ function render(){
 }
 tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;tabs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x==b));try{history.replaceState(null,'',cur=='all'?' ':'#'+cur)}catch(_){}render()});
 document.getElementById('q').addEventListener('input',e=>{term=e.target.value;render()});
-const vb=document.getElementById('view');vb.addEventListener('click',()=>{mods=!mods;vb.setAttribute('aria-pressed',mods);render()});
+const vb=document.getElementById('view'),tvb=document.getElementById('teamv');vb.addEventListener('click',()=>{mods=!mods;if(mods){teams=false;tvb.setAttribute('aria-pressed',false)}vb.setAttribute('aria-pressed',mods);render()});tvb.addEventListener('click',()=>{teams=!teams;if(teams){mods=false;vb.setAttribute('aria-pressed',false)}tvb.setAttribute('aria-pressed',teams);render()});
 rb.addEventListener('click',()=>{rareOnly=!rareOnly;rb.setAttribute('aria-pressed',rareOnly);render()});
 document.getElementById('srcs').innerHTML=['aka','angels','lib','lopez','zd','sft','mtx','faq'].map(k=>`<li><a href="${esc(S[k][1])}">${esc(S[k][0])}</a></li>`).join('');
 render();

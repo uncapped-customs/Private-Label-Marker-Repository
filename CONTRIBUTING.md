@@ -31,7 +31,7 @@ Go to **Issues**, then **New issue**, and pick a form. Fill in what you know, at
 
 | Field | What to put |
 |---|---|
-| `marker` | Must match the file it's in. One of `timmy`, `angel`, `aka`, `shocker`, `ego`, `dm` |
+| `marker` | Must match the file it's in. One of `timmy`, `angel`, `aka`, `shocker`, `ego`, `dm`, `icd`, `quest`, `alien`, `macdev` |
 | `name` | On the AKA tab, start with `Viking:` or `Excalibur:` |
 | `years` | `2002`, `2003–04` or `~2004` |
 | `quantity` | A number, a range like `10–25`, `~200`, or `—` if unknown |
