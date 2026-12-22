@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electro mill pattern archive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9e9e6,#121316);--card:light-dark(#fff,#1b1d22);--ink:light-dark(#141414,#ececea);--mute:light-dark(#5b5b58,#a3a3a0);--line:light-dark(#d2d2cd,#2c2f36);--red:light-dark(#c8102e,#ff4a5f);--blue:light-dark(#1f4fd1,#7da2ff);--gold:light-dark(#9a6a00,#e8b54a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;margin:0}
+a{color:var(--blue)}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(16px,4vw,48px);align-items:center}
+.hero h1{font-size:clamp(36px,5.5vw,54px)}
+.hero p{max-width:60ch;margin:.8em 0 0;font-size:17px}
+.hero figure{margin:0}
+.hero figure img{width:100%;height:auto;display:block;border-radius:8px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.hero figcaption{font-size:13px;opacity:.85;margin-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px}
+.stats div{font-size:14px}
+.stats b{display:block;font:800 34px/1 "Saira Condensed",sans-serif}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <h1>Electro mill pattern archive, 1997–2006</h1>
+   <p>Every factory, shop and private-label milling pattern I could document for Intimidators, Angels, Vikings, Excaliburs, Shockers, Dye DMs and Egos — with years, who cut it, how many were made and where to see photos, plus the mods, parts and how-tos for each platform.</p>
+   <div class="stats" id="stats"></div>
+  </div>
+  <figure>
+   <img src="img/ripper1-left.jpg" alt="Ripper 1 Intimidator, left side, gold-to-black fade">
+   <figcaption>Ripper 1 Intimidator, gold-to-black fade</figcaption>
+  </figure>
+ </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding-block:10px}
+.tabs{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto}
+.tabs button,.tog{font:600 15px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tog[aria-pressed=true]{background:var(--gold);color:#fff;border-color:var(--gold)}
+#q{flex:1 1 220px;font:16px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+</style>
+<nav class="bar" aria-label="Filters">
+ <div class="wrap">
+  <div class="tabs" id="tabs"></div>
+  <input id="q" type="search" placeholder="Search pattern, shop, year…" aria-label="Search">
+  <button class="tog" id="rare" aria-pressed="false">Rare only</button>
+  <button class="tog" id="view" aria-pressed="false">Mods &amp; parts</button>
+ </div>
+</nav>
+
+<style>
+.key{font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 18px;padding-top:16px}
+.pill{display:inline-block;font:600 12.5px Inter,sans-serif;padding:2px 9px;border-radius:10px;white-space:nowrap}
+.c-insider{background:var(--blue);color:#fff}
+.c-consensus{background:light-dark(#dfe7ff,#23314f);color:var(--blue)}
+.c-claim{background:light-dark(#fbe6c2,#3d3015);color:var(--gold)}
+.c-unknown{background:light-dark(#e3e3df,#2a2c31);color:var(--mute)}
+</style>
+<div class="band" style="padding-block:0 4px"><div class="wrap key">
+ <span><span class="pill c-insider">Insider</span> number from the maker, machinist or team</span>
+ <span><span class="pill c-consensus">Consensus</span> repeated across collector threads</span>
+ <span><span class="pill c-claim">Single claim</span> one post or listing, unverified</span>
+ <span><span class="pill c-unknown">Unknown</span> no credible figure found</span>
+</div></div>
+
+<style>
+main section{margin-top:clamp(24px,4vw,44px)}
+.mh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.mh h2{font-size:clamp(30px,4vw,44px)}
+.mh p{margin:0;color:var(--mute);font-size:15px;flex:1 1 320px}
+h3{font-size:24px;margin:22px 0 8px}
+.snote{font-size:14px;color:var(--mute);margin:0 0 10px;max-width:80ch}
+h3.r{color:var(--gold)}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px}
+th{text-align:left;font:600 13px Inter,sans-serif;color:var(--mute);padding:10px;border-bottom:1px solid var(--line)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n{font-weight:600}
+td.qty{font:800 20px/1.1 "Saira Condensed",sans-serif;white-space:nowrap}
+td .note{display:block;font-size:13.5px;color:var(--mute);font-weight:400;margin-top:3px}
+td.ph a{display:inline-block;margin:0 10px 4px 0;font-size:14px}
+tr.isr td.qty{color:var(--gold)}
+.gal{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+.lb::backdrop{background:rgba(0,0,0,.85)}
+.lb img{display:block;max-width:96vw;max-height:84vh;object-fit:contain;border-radius:8px}
+.lb p{color:#fff;font-size:14px;margin:8px 0 0;text-align:center}
+.lb button{position:fixed;top:12px;right:12px;font:700 16px Inter,sans-serif;padding:10px 16px;border-radius:999px;border:0;background:#fff;color:#111;cursor:pointer}
+.gal img{height:170px;width:auto;max-width:100%;object-fit:contain;border-radius:6px;display:block}
+.cred{display:block;font:400 13px Inter,sans-serif;color:var(--mute);margin-top:4px}
+.empty{padding:14px;color:var(--mute);background:var(--card)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 10px;padding-inline-start:calc(8em + 10px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font:600 13px Inter,sans-serif}.stack td:empty{display:none}}
+</style>
+<main class="band" style="padding-top:8px"><div class="wrap" id="out"></div></main>
+
+<style>
+.foot{background:var(--card);border-top:1px solid var(--line)}
+.foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.foot h2{font-size:30px;margin-bottom:8px}
+.foot li{margin-bottom:6px;font-size:15px}
+.foot p{font-size:15px;max-width:65ch}
+</style>
+<footer class="band foot">
+ <div class="wrap">
+  <div>
+   <h2>How to read the numbers</h2>
+   <p>Factory runs from this era were almost never published. Where a count exists it usually traces back to a machinist, a factory tech or a team member posting years later, so treat every figure as an estimate and check the confidence tag. Patterns marked "Unknown" were real production items with no credible count — not necessarily common.</p>
+   <p>Photos come from collectors and from old forum and catalog pages; each belongs to whoever took it. If one is yours and you want a credit added or the photo removed, open a correction (link on the right). Where a photo is missing, the entry links to its source thread and a ready-made image search.</p>
+   <p>Scope stops at roughly 2005 (Intimidator Gen 3, Angel Speed/IR3, Viking/Excal 04–05, Shocker SFT, DM4–DM5), plus Ego 05–06. The Matrix entries before the DM4 are included because the "DM3" is a private-label Gen-E body.</p>
+  </div>
+  <div>
+   <h2>Not yet covered</h2>
+   <p>Old magazine scans (Action Pursuit Games, Paintball Magazine, Paintball Sports International, Facefull) and the Warpig archive weren't searchable in this pass — Warpig turned up only a 2004 review of the '03 Shocker. Magazine ads are the best way to pin release years and launch colors for the Unknown rows.</p>
+   <h2 style="margin-top:20px">Help build this archive</h2>
+   <p>Know a count, a year or who milled something? Have a photo of a pattern that is missing one? These forms need a free GitHub account; every change is reviewed before it goes live.</p>
+   <ul id="contrib"><li>Contribution links appear here once the site is on GitHub Pages.</li></ul>
+   <h2 style="margin-top:20px">Main sources</h2>
+   <ul id="srcs"></ul>
+  </div>
+ </div>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Photo"><button type="button" id="lbx">✕ Close</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+<script src="app.js"></script>
+</body>
+</html>
