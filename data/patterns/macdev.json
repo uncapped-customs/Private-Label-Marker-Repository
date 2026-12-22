@@ -1,0 +1,8 @@
+[
+{"marker":"macdev","name":"Sonic Bushmaster","years":"Before 2003","milled_by":"MacDev, under licence from ICD","quantity":"—","confidence":"unknown","note":"MacDev's licensed version of the ICD Bushmaster, its first electro before its own designs.","sources":["mdcy"]},
+{"marker":"macdev","name":"Cyborg (04)","years":"2003–04","milled_by":"MacDev","quantity":"—","confidence":"unknown","note":"MacDev's first in-house electropneumatic marker: open bolt, stacked tube, poppet valve. Released in 2003 as the 04 model.","sources":["mdcy","mdsup"]},
+{"marker":"macdev","name":"Cyborg 05","years":"2005","milled_by":"MacDev","quantity":"—","confidence":"unknown","sources":["mdsup"]},
+{"marker":"macdev","name":"Cyborg 06","years":"2006","milled_by":"MacDev","quantity":"—","confidence":"unknown","note":"One seller lists the 06 body as cut from the same extrusion as the AKA Merlin; unverified.","sources":["mdsup","mdcy06b"]},
+{"marker":"macdev","name":"Cyborg 07","years":"Dec 2006–07","milled_by":"MacDev","quantity":"—","confidence":"unknown","note":"Announced in September 2006 with a lower body, more milling and less weight, plus a new solenoid, LPR, detents, RED valve and 07 Gladiator. Bundled with a Sonic ASA.","sources":["mdcy07"]},
+{"marker":"macdev","name":"Droid","years":"2007","milled_by":"MacDev","quantity":"—","confidence":"unknown","note":"MacDev's first spool-valve marker and the platform the 2009 Clone grew from.","sources":["mddroid"]}
+]

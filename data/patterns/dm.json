@@ -1,0 +1,20 @@
+[
+{"marker":"dm","name":"Airtech Matrix","years":"2000","milled_by":"Airtech (via Diablo)","quantity":"—","confidence":"unknown","note":"Shown at World Cup 2000. No eyes, no LPR.","sources":["mtx"]},
+{"marker":"dm","name":"Gen-E base LED / LCD","years":"2002–03","milled_by":"Gen-E","quantity":"—","confidence":"unknown","note":"Single colors, gloss or dust.","sources":["mtx"]},
+{"marker":"dm","name":"NYX Matrix (3 gens)","years":"2002–04","milled_by":"Gen-E / Dye bodies","quantity":"~1,000–1,200","confidence":"consensus","note":"Raised skull and X milling; gen 3 (2004) pocketed and most limited.","sources":["mtx"],"image_search":"NYX Matrix paintball skull"},
+{"marker":"dm","name":"Toxic Matrix (3 gens)","years":"2002–04","milled_by":"Gen-E / Toxic Performance","quantity":"—","confidence":"unknown","note":"Liquid-swirl lines. Gen 1 eyeless; gen 2 CNC with eyes.","sources":["mtx"]},
+{"marker":"dm","name":"FreeFlow Trauma (2 gens)","years":"2002–03","milled_by":"FreeFlow","quantity":"~150–200 per gen","confidence":"consensus","note":"Built in batches of 10; \"Baltimore Trauma\" milled on sides.","sources":["mtx"]},
+{"marker":"dm","name":"The Matrix Center (TMC)","years":"2002+","milled_by":"TMC","quantity":"—","confidence":"unknown","note":"Gen-E bodies.","sources":["mtx"]},
+{"marker":"dm","name":"Dye Matrix LCD (\"DM3\")","years":"2003","milled_by":"Dye (Gen-E body)","quantity":"—","confidence":"unknown","note":"Plain body; teardrop or slot milled on the trigger frame. \"DM3\" name came after the DM4.","sources":["mtx","dm3"]},
+{"marker":"dm","name":"DM4","years":"2004","milled_by":"Dye","quantity":"—","confidence":"unknown","sources":["dmevo"]},
+{"marker":"dm","name":"DM4 Shocktech","years":"2004","milled_by":"Shocktech","quantity":"—","confidence":"unknown","note":"A separate marker from the DM5 Shocktech, not one milling across both years. Called the only private-label DM4/DM5 in the MCB history, though a Dark DM4 is also listed elsewhere. Pictured: blue, with \"Shocktech\" and the ST logo milled into the side of the body and a Shocktech ASA.","sources":["mtx"],"photos":["dm4-shocktech-left"]},
+{"marker":"dm","name":"DM5 Shocktech","years":"2005","milled_by":"Shocktech","quantity":"—","confidence":"unknown","note":"A separate marker from the DM4 Shocktech. Large ST logo milled into the rear of the body, with Shocktech feedneck, trigger and ASA. Pictured: matte black with silver accents.","sources":["mtx"],"photos":["dm5-shocktech-right"]},
+{"marker":"dm","name":"Dark DM4","years":"2004","milled_by":"Warped Sportz","quantity":"—","confidence":"unknown","sources":["dmevo"]},
+{"marker":"dm","name":"DM5","years":"2005","milled_by":"Dye","quantity":"—","confidence":"unknown","sources":["dmevo"]},
+{"marker":"dm","name":"Ironmen Matrix","years":"2002","milled_by":"Gen-E / Duane Parsons","quantity":"~100–125","confidence":"insider","rare":true,"note":"Dead air chamber milled off; shield and \"Ironmen Los Angeles\" milled; red/black. Figure from the designers.","sources":["mtx"],"image_search":"Ironmen Matrix Gen-E"},
+{"marker":"dm","name":"Aardvark Tequila / Tequila Sunrise","years":"2001–02","milled_by":"Aardvark","quantity":"~25 each","confidence":"consensus","rare":true,"note":"Windows milled around the drivetrain chamber.","sources":["mtx"]},
+{"marker":"dm","name":"KAPP Matrix","years":"2001–02","milled_by":"KAPP","quantity":"—","confidence":"unknown","rare":true,"sources":["mtx"]},
+{"marker":"dm","name":"Shocktech Matrix (Airtech era)","years":"2001–02","milled_by":"Shocktech","quantity":"—","confidence":"unknown","rare":true,"note":"Image and Trauma team guns.","sources":["mtx"]},
+{"marker":"dm","name":"FreeFlow 2004 (Dye bodies)","years":"2004","milled_by":"FreeFlow","quantity":"—","confidence":"unknown","rare":true,"note":"Very limited, new non-Trauma milling.","sources":["mtx"]},
+{"marker":"dm","name":"FreeFlow Lockout / Demonic team guns","years":"2002–03","milled_by":"FreeFlow","quantity":"—","confidence":"unknown","rare":true,"sources":["mtx"]}
+]

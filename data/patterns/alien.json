@@ -1,0 +1,10 @@
+[
+{"marker":"alien","name":"Revelation (A1)","years":"—","milled_by":"Alien Paintball (Jack Rice)","quantity":"—","confidence":"unknown","rare":true,"note":"Jack Rice's first design, with a trap-door feed. Never fully released.","sources":["alienph","alienpec"]},
+{"marker":"alien","name":"Interceptor","years":"2005","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","note":"The first production Alien.","sources":["alienph","alienvr","alienman"]},
+{"marker":"alien","name":"Interceptor (second version)","years":"2006","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","note":"Revised with looser tolerances than the first run. Alien first approached XSV to shoot it as a team; some members briefly did before XSV went with Planet Eclipse.","sources":["alienph"]},
+{"marker":"alien","name":"Remains","years":"2006","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","sources":["alienvr","alienman"]},
+{"marker":"alien","name":"Independence 08","years":"2008","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","sources":["alienvr","alienman"]},
+{"marker":"alien","name":"Independence 09","years":"2009","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","sources":["alienvr"]},
+{"marker":"alien","name":"Invasion","years":"2011","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","sources":["alienvr"]},
+{"marker":"alien","name":"Deception","years":"~2013–14","milled_by":"Alien Paintball","quantity":"—","confidence":"unknown","note":"No external hoses or macroline. Introduced Alien's Morph valve, later fitted to the Independence and Remains and sold as an Autococker kit.","sources":["aliendec","alienpec"]}
+]
