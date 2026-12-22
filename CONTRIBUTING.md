@@ -7,12 +7,12 @@ Go to **Issues**, then **New issue**, and pick a form. Fill in what you know, at
 ## Editing the data yourself
 
 1. Open the file in `data/`, then click the pencil icon.
-2. Make your change. Copy an existing entry and edit it, so the commas and brackets stay right.
+2. Make your change. Each entry is one line: copy an existing line and edit it, so the commas and brackets stay right. `note`, `sources`, `photos` and `rare` can be left out when empty.
 3. Click **Commit changes**, then choose **Create a new branch and start a pull request**.
 4. An automatic check runs. If it finds a problem, such as a typo in a source key or a missing photo file, it says what and where. Fix it in the same pull request.
 5. A maintainer reviews and merges it, and the site updates within a minute or two.
 
-### A pattern entry (`data/patterns.json`)
+### A pattern entry (`data/patterns/<marker>.json`)
 
 ```json
 {
@@ -31,12 +31,12 @@ Go to **Issues**, then **New issue**, and pick a form. Fill in what you know, at
 
 | Field | What to put |
 |---|---|
-| `marker` | One of `timmy`, `angel`, `aka`, `shocker`, `ego`, `dm` |
+| `marker` | Must match the file it's in. One of `timmy`, `angel`, `aka`, `shocker`, `ego`, `dm` |
 | `name` | On the AKA tab, start with `Viking:` or `Excalibur:` |
 | `years` | `2002`, `2003–04` or `~2004` |
 | `quantity` | A number, a range like `10–25`, `~200`, or `—` if unknown |
 | `confidence` | `insider`, `consensus`, `claim` or `unknown` (see README) |
-| `rare` | `true` puts it in "Ultra-low quantity & one-offs" |
+| `rare` | `true` puts it in "Ultra-low quantity & one-offs". Leave it out for production patterns. |
 | `sources` | Keys from `data/sources.json`. To cite something new, add it there first: `"mykey": {"label": "Short title", "url": "https://…"}` |
 | `photos` | File names in `img/`, without `.jpg` |
 | `image_search` | Optional. Overrides the "image search" link's search words. |

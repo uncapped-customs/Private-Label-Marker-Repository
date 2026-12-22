@@ -6,7 +6,7 @@
 let REPO='';
 const get=f=>fetch('data/'+f,{cache:'no-cache'}).then(r=>{if(!r.ok)throw new Error(f);return r.json()});
 let srcs,mk,pat,md,pt,sl;
-try{[srcs,mk,pat,md,pt,sl]=await Promise.all(['sources.json','markers.json','patterns.json','mods.json','parts.json','seals.json'].map(get))}
+try{[srcs,mk,md,pt,sl]=await Promise.all(['sources.json','markers.json','mods.json','parts.json','seals.json'].map(get));pat=(await Promise.all(mk.map(m=>get('patterns/'+m.key+'.json')))).flat()}
 catch(e){document.getElementById('out').innerHTML='<div class="empty">The data files did not load ('+e.message+'). If you opened index.html straight from your computer, open the GitHub Pages address instead, or run a local server (see README).</div>';return}
 const S=Object.fromEntries(Object.entries(srcs).map(([k,v])=>[k,[v.label,v.url]]));
 const M=mk.map(x=>[x.key,x.name,x.summary]);

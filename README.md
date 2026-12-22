@@ -1,6 +1,6 @@
 # Electro mill pattern archive, 1997–2006
 
-A community reference for the milling patterns on late-1990s and early-2000s electronic paintball markers. It covers Bob Long Intimidators, WDP Angels, AKA Vikings and Excaliburs, Smart Parts Shockers, Planet Eclipse Egos (05/06) and Dye DMs. For each pattern it records the years, who milled it, how many were made, how sure we are of that number, and photos. A second view covers DIY mods, aftermarket parts and full seal lists with metric alternates.
+A community reference for the milling patterns on late-1990s and early-2000s electronic paintball markers. It covers Bob Long Intimidators, WDP Angels, AKA Vikings and Excaliburs, Smart Parts Shockers, Planet Eclipse Egos (05/06), Dye DMs, FEP Quests, Alien markers and MacDevs. For each pattern it records the years, who milled it, how many were made, how sure we are of that number, and photos. A second view covers DIY mods, aftermarket parts and full seal lists with metric alternates.
 
 The forums where this was documented are closing down one by one. This archive keeps the information in one place that anyone can read, correct and add to.
 
@@ -32,7 +32,7 @@ If you're comfortable editing files, you can change the data directly. See [CONT
 | Path | What it holds |
 |---|---|
 | `index.html`, `app.js` | The page itself. Leave these alone unless you're changing how the site looks. |
-| `data/patterns.json` | Every milling pattern |
+| `data/patterns/` | Every milling pattern, one file per marker (`timmy.json`, `angel.json` and so on) |
 | `data/markers.json` | The marker tabs and their summaries |
 | `data/mods.json` | DIY mods and how-tos |
 | `data/parts.json` | The aftermarket parts catalog |
