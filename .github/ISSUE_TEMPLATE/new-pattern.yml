@@ -18,6 +18,9 @@ body:
         - Shocker (Smart Parts)
         - Ego (Planet Eclipse)
         - Dye DM / Matrix
+        - FEP Quest
+        - Alien
+        - MacDev
     validations:
       required: true
   - type: input
