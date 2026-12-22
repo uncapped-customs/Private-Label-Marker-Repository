@@ -1,0 +1,44 @@
+name: Send a photo
+description: A photo for an entry that has none, or a better one.
+title: "[Photo] "
+labels: [photo]
+body:
+  - type: dropdown
+    id: marker
+    attributes:
+      label: Marker
+      options:
+        - Intimidator (Bob Long)
+        - Angel (WDP)
+        - AKA Viking
+        - AKA Excalibur
+        - Shocker (Smart Parts)
+        - Ego (Planet Eclipse)
+        - Dye DM / Matrix
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry is it for?
+      description: Use the name shown on the site, or describe it if it isn't listed yet.
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag the photos into this box. A side-on shot on a plain background works best.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How should we credit you? (optional)
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Permission
+      options:
+        - label: These photos are mine, or I have the owner's permission to share them here.
+          required: true

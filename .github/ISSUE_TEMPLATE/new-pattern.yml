@@ -1,0 +1,71 @@
+name: Add a pattern or a count
+description: A milling pattern that is missing, or a production number, year or maker for one that is listed.
+title: "[Pattern] "
+labels: [new pattern]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping. Every submission is checked before it goes on the site, so a source or a photo makes it much quicker to add.
+  - type: dropdown
+    id: marker
+    attributes:
+      label: Marker
+      options:
+        - Intimidator (Bob Long)
+        - Angel (WDP)
+        - AKA Viking
+        - AKA Excalibur
+        - Shocker (Smart Parts)
+        - Ego (Planet Eclipse)
+        - Dye DM / Matrix
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Pattern name
+      placeholder: e.g. Ripper 2, Dark Angel LCD v2, DC FSP
+    validations:
+      required: true
+  - type: input
+    id: years
+    attributes:
+      label: Year or years
+      placeholder: e.g. 2002, or 2003–04
+  - type: input
+    id: milled_by
+    attributes:
+      label: Milled by
+      placeholder: Factory, shop, team or person
+  - type: input
+    id: quantity
+    attributes:
+      label: How many were made
+      placeholder: e.g. 13, ~25, 1 of 1
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: Where does the number come from?
+      options:
+        - The maker, machinist or team (insider)
+        - Repeated across several collector threads (consensus)
+        - One post, listing or owner (single claim)
+        - I don't know
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to threads, listings, catalog scans or ads.
+  - type: textarea
+    id: notes
+    attributes:
+      label: How to identify it, and anything else
+      description: Distinguishing cuts, logos, colours, internals. You can drag photos straight into this box.
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Photos
+      options:
+        - label: Any photos I attached are mine, or I have the owner's permission to share them here.
