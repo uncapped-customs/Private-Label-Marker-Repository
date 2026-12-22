@@ -1,0 +1,32 @@
+[
+  {
+    "key": "timmy",
+    "name": "Intimidator",
+    "summary": "Bob Long; Gen 1 (2000–01), Gen 2 \"2K2\" line (2002–03), Gen 2.5, Gen 3 (late 2003–05). Rare Intimidators are defined by milling more than by anodizing."
+  },
+  {
+    "key": "angel",
+    "name": "Angel",
+    "summary": "WDP. LED (1996/97–99), LCD (1999–2003), IR3 (2002), Speed (2003–04). The C&C (\"cut & carved\") bodies carry WDP's own milling; private labels carry the retailer's."
+  },
+  {
+    "key": "aka",
+    "name": "AKA",
+    "summary": "AKA Excalibur (2000–2004, dual solenoid) and Viking (c. 2002–2005, single solenoid). Most milling was done by outside shops on AKA bodies; Excaliburs generally got the same patterns in smaller numbers. Serials run across all patterns."
+  },
+  {
+    "key": "shocker",
+    "name": "Shocker",
+    "summary": "Smart Parts. pVI \"shoebox\" (1996–97), Shocker Sport (1998–2002), the single-tube SFT (2003–06; the base model is also called the '03 Shocker) and its private labels, and the NXT private labels that followed (2007–08)."
+  },
+  {
+    "key": "ego",
+    "name": "Ego",
+    "summary": "Planet Eclipse. Ego 05 (late 2004) and Ego 06. After 2006 the milled lines were mainly Vicious team guns and the SL series (SL74, SL8R, SL94), so the section stops at 2006."
+  },
+  {
+    "key": "dm",
+    "name": "Dye DM",
+    "summary": "Matrix lineage: Airtech (2000), Gen-E and its private labels (2001–03), the Dye Matrix LCD \"DM3\" (2003), DM4 (2004), DM5 (2005)."
+  }
+]

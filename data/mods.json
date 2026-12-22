@@ -1,0 +1,582 @@
+[
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Shortened LP hoses with 90° barbs",
+    "type": "Mod",
+    "description": "Swaps the stock barbs for 90° elbows so the hose from the barb to the solenoid drops from about 4\" to 2.25\". Less volume to fill means a crisper cycle at lower LPR pressure. Some argue the elbow restricts flow as much as the hose it saves.",
+    "sources": [
+      "juit",
+      "lphose"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "High-flow barbs and hose sizing",
+    "type": "Part",
+    "description": "Since about April 2003, Intimidators ship with high-flow barbs: a .050\" allen key fits inside one. Original barbs take 1/16\" ID hose; high-flow barbs take 3/32\". Larger barbs have thinner walls and snap more easily. All Intimidator barbs and hoses interchange.",
+    "sources": [
+      "timfaq",
+      "timbarb",
+      "timcompat"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Juit internals package",
+    "type": "Mod",
+    "description": "Gen 5 cup seal on an Empire poppet shaft, a black Spyder valve spring, and a modded Evil punch kit with an extra o-ring spacer to reduce air volume.",
+    "sources": [
+      "juit"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Hybrid AP knob and low-pressure barb kit",
+    "type": "Part",
+    "description": "The AP knob vents excess air for better ram efficiency; the Hybrid barb kit lets the solenoid run at lower pressure.",
+    "sources": [
+      "timup"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Regulator swaps (CP grip reg, AKA Sidewinder)",
+    "type": "Part",
+    "description": "The common torpedo-reg replacements.",
+    "sources": [
+      "timup"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Gen 1/2/3 ↔ Gen 4 parts compatibility",
+    "type": "How-to",
+    "description": "Which bolts, LPR blocks, LPRs, volumizers, barbs and harnesses cross over between generations. Gen 4 bolts are about 1/8\" shorter.",
+    "sources": [
+      "timcompat"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "360° inline regulator service",
+    "type": "How-to",
+    "description": "Bob Long factory guide: clean and re-grease about every 10 cases. Unscrew the reg from the vertical adapter, split the two halves, tap out the piston, spring stack and follower; grease the piston o-ring with Dow 55 (the spring-stack retainer o-ring stays dry). Stack the washers )()()()(, outer ones curving outward. Velocity: 1/8\" Allen, clockwise raises it. Loosen the top set screws to rotate the macroline fitting.",
+    "sources": [
+      "bl360"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Blast hole mod",
+    "type": "Mod",
+    "description": "For older Intimidators. Bob Long drilled two holes in one pass; the second one, between the top and bottom tubes, lines up with the large hole in the valve section of the ram sleeve and carries the firing air up into the top tube and through the bolt. The mod drills both holes out so the inner one is larger, removing an airflow bottleneck. Later bodies came from the factory with the larger hole. Needs a drill press or mill.",
+    "sources": [
+      "blasthole"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "\"2K5-ing\" a Gen 2 Intimidator",
+    "type": "Mod",
+    "description": "Fitting 2K5-style parts to a 2K2-era body (ECX, 2K2, Dragon, Lasoya, Species, Shocktech) makes it work like a 2K4/2K5 gun with a different body. Parts: 2K5 frame, 2K5 board and harnesses, 2K5 LPR block (front block) and 2K5 LPR; the 2K5 ram kit is optional. Some just fit the frame for the look, and old electronics still work in it. Posters stress that the LPR and front block are the parts that matter. An Empire front block bolts straight on; some Alias blocks fit, others need the body tapped for a retaining screw like the ram screw. Trigger guards on the 2K5 frame may need the hose guard cut off to clear aftermarket triggers.",
+    "sources": [
+      "tm2k5"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "Bob Long's gas-up procedure",
+    "type": "How-to",
+    "description": "From Bob Long by phone: gas up, then back both reg screws out flush with the end caps while firing until it will not cycle. Turn the LPR in about 1/16 turn at a time while firing until the main gauge reads 85 psi. Turn the HPR in until about 4 threads show (roughly 250–310 fps), then fine-tune at the chrono. Do not degas for the rest of the day; use the power switch instead, so the reg springs stay under steady pressure and velocity stays consistent. (Later advice in the FAQ runs the LPR at 65–75 psi; see LPR setting.)",
+    "sources": [
+      "tmgas"
+    ]
+  },
+  {
+    "markers": [
+      "timmy"
+    ],
+    "name": "LPR setting",
+    "type": "How-to",
+    "description": "Run the LPR around 65–75 psi and leave it there; it is not a velocity adjuster.",
+    "sources": [
+      "timfaq"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Spring bolt mod",
+    "type": "Mod",
+    "description": "A spring at the back of the bolt helps it close, so the gun runs at lower input pressure with less air. HE bolts need the back bored out on a drill press. NDZ Stinger v3m, Pooty v1, TechT Enertia and Lurker Eigenbolt have it built in.",
+    "sources": [
+      "spring2",
+      "zdspring",
+      "zdfire"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "IPR mod",
+    "type": "Mod",
+    "description": "Adds a check valve in the left solenoid insert so bolt air no longer starves between shots, for better shot-to-shot consistency at high rates of fire. DIY walk-through, plus a machined drop-in kit that works in any SFT or NXT.",
+    "sources": [
+      "ipr1",
+      "ipr2",
+      "shluxe"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Solenoid vent mod",
+    "type": "Mod",
+    "description": "Drilling the solenoid block (about .050\" bit, drill press) vents the air holding the bolt back faster, cutting dwell. Works on Parker or Humphrey solenoids; practise on a dead one first.",
+    "sources": [
+      "svent",
+      "sveff"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Anti-rollback (ARB) screw",
+    "type": "Mod",
+    "description": "A screw through the LP bolt guide stops balls rolling back into an open-face bolt. Only works with open-face bolts. Built into Nummech Lobe, Rim and Airsmith guides.",
+    "sources": [
+      "nummech",
+      "zdfire"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "LP / ULP bolt guides and fire chambers",
+    "type": "Part",
+    "description": "Hollow-shaft guides and milled-out cans add air volume for lower pressure: NDZ adjustable, NDZ tool-free ULP, Pooty ULP, Nummech Lobe, Rim and Airsmith (with gauge port), Hybrid and Bloodline tool-free guides. ULP cans need a sealed private-label body.",
+    "sources": [
+      "zdfire",
+      "zdndz"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Aftermarket bolts",
+    "type": "Part",
+    "description": "NDZ Stinger v1/v2/v3/v3m, Pooty v1/v2, TechT Enertia, Lurker Eigenbolt, NoX NV and Kilo, Evolve v1/v2/ULP and Freeflow kits. Freeflow kits are often unreliable; Evolve v1 had cycling problems.",
+    "sources": [
+      "zdfire"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Manifolds",
+    "type": "Part",
+    "description": "NDZ and Evolve stainless manifolds resist stripping. The SP Air Vent, SpeedsCustom adjustable and Nummech SAM manifolds slow the bolt for brittle paint, the opposite of the spring and vent mods.",
+    "sources": [
+      "zdsol",
+      "spvent"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Solenoid choices",
+    "type": "Part",
+    "description": "Parker K4H03 (2003–05 stock), later Parker K-series, and the Humphrey CRCB-0045W, which vents more but needs longer dwell.",
+    "sources": [
+      "zdsol"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Shego",
+    "type": "Mod",
+    "description": "Ego frame, board and eyes on a Shocker bolt system. Proven solenoids: Parker Shocker (needs its upper board desoldered and the low-pressure spring swapped), Impulse, or an 05/06 Ego solenoid, which bolts to the Shocker manifold unmodified.",
+    "sources": [
+      "shegoinfo",
+      "shegobuild",
+      "shbuild"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "SFT → NXT conversion, Shimmy and Shuxe builds",
+    "type": "Mod",
+    "description": "Milling an SFT for NXT eyes and vertical adapter; hybrids with Intimidator (Shimmy) and Luxe (Shuxe) parts.",
+    "sources": [
+      "shbuild"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Flipped trigger microswitch",
+    "type": "Mod",
+    "description": "",
+    "sources": [
+      "zdflip"
+    ]
+  },
+  {
+    "markers": [
+      "shocker"
+    ],
+    "name": "Setting dwell and pressure",
+    "type": "How-to",
+    "description": "ZDSPB's method for finding the right dwell on any lower board.",
+    "sources": [
+      "zdelec",
+      "zdidx"
+    ]
+  },
+  {
+    "markers": [
+      "ego"
+    ],
+    "name": "QEV delete (05/06)",
+    "type": "Mod",
+    "description": "Replaces the small red metric QEVs with barbs. The red QEVs are no longer made and failed often. Some owners re-thread for common 10-32 cocker QEVs. Others warn that running without QEVs shortens solenoid life, so keep at least the rear one or lower the rate of fire.",
+    "sources": [
+      "egonoqev",
+      "egoremodel",
+      "egomcb2",
+      "egofaq",
+      "egoqevm"
+    ]
+  },
+  {
+    "markers": [
+      "ego"
+    ],
+    "name": "LV2 solenoid conversion",
+    "type": "Mod",
+    "description": "An adapter manifold plus a 3.3V inline regulator lets an 05–08 Ego, SL74 or SL8R run a current LV1.6/LV2 solenoid. Direct fit on 05/06; 07/08 need slight solenoid trimming. One maker shared design files.",
+    "sources": [
+      "egolv2",
+      "egomcb"
+    ]
+  },
+  {
+    "markers": [
+      "ego"
+    ],
+    "name": "Rebuilding an 05/06 solenoid",
+    "type": "How-to",
+    "description": "Only the spool housing is Ego-specific, so a similar ASCO solenoid can take the old spool housing and have the Ego connector soldered on. The 05/06 air passages are slightly undersized, which can make a tired solenoid look dead.",
+    "sources": [
+      "egonoidfix",
+      "egomcb"
+    ]
+  },
+  {
+    "markers": [
+      "ego"
+    ],
+    "name": "Etek / Ego 8 / Etek 2 solenoid swap",
+    "type": "Mod",
+    "description": "Works with the matching manifold; raise dwell to about 13 ms.",
+    "sources": [
+      "egoetek",
+      "ego06noid"
+    ]
+  },
+  {
+    "markers": [
+      "ego"
+    ],
+    "name": "Parts compatibility by generation",
+    "type": "How-to",
+    "description": "The feedneck and solenoid are unique to the 05/06; the bolt pin is shared through the Ego 8.",
+    "sources": [
+      "egocompat"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Low-pressure (ERA / LPR) mod",
+    "type": "Mod",
+    "description": "For HP Angels (LED, LCD, IR3): remove the stock reg, fit an externally adjustable LP regulator and open up the valve chamber so the gun can run a volumizer like the LP Angels. The FreeFlow ERA mod is the simpler version.",
+    "sources": [
+      "angera",
+      "angff",
+      "anglcdlp"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Battery-tube volumizer",
+    "type": "Mod",
+    "description": "Breach the wall between the valve chamber and battery tube by slant-drilling or coming up from below, then plug the battery tube to use it as a volumizer.",
+    "sources": [
+      "angvol",
+      "angfly"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Valve, spring and hammer swaps",
+    "type": "Mod",
+    "description": "An Evil or AKA valve with a soft valve spring for low pressure (solid bolts only), a stainless Speed 03/04 ram, and a lighter hammer at slightly higher LPR pressure.",
+    "sources": [
+      "angir3",
+      "anglcdlp"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Magno mod",
+    "type": "Mod",
+    "description": "Opposing magnets glued to the valve stem and the LPR butt let a lighter hammer still open the valve fully.",
+    "sources": [
+      "angmagno"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "True low-pressure LED/LCD conversion (machined)",
+    "type": "Mod",
+    "description": "The early full LP conversion, and a machine-shop job rather than a bolt-in. rkj1974's 2013 build on a worn LCD Fly: mill a 3/4\" slot between the valve tube and battery tube to merge them into one large air volume (so the board must move out of the tube, e.g. a Virtue A4-05 board, and the battery tube stays sealed); fit a modified Speed 05 valve body and mill the body to match; open and ramp the air passages through the body, vertical-adapter plate and VA, and add porting to the LPR body; turn a custom stainless hammer, because the stock hammer's deep centre hole wastes valve travel. He also tapped the body for double ball detents instead of eyes. Bodies modified this way still run stock LCD parts if needed. First settings: 200 psi in, LPR 62 psi, Virtue dwell 20 gave about 255 fps; 235 psi in gave 280 fps. Later he ran the LPR at 70 psi with dwell 14. Compare the relocated-LPR conversion below: it keeps a regulator in the battery tube rather than using the tube as volume.",
+    "sources": [
+      "angfly"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Low-pressure conversion with relocated LPR (machined)",
+    "type": "Mod",
+    "description": "The other route, done earlier by NenjaBen on a Dust Blue Lasoya IR3 already converted to Fly-style electronics (Angry Tadao board, G7 45° frame). Steps: drop the stock LPR and fit a G7 LPR in the battery tube, with its piston milled down to take IR3 disc springs; feed it high pressure by drilling up through the flash-tank manifold bolt hole to the middle of the two tubes and opening through with a Dremel, then seal that bolt with Teflon on assembly; locate the LPR with a 10-32 set screw (tapered tip into the LPR pin pocket); cut the LP passage with a #199 Dremel cutter; plug the old LP, relief and retaining-pin holes in the original tube after anodizing and add a relief hole at the new LPR spot. Also: ported valve, turned-down valve stem, widened valve/body/breech passages, milled-down stock hammer, polished ram shaft, a bobbin made from a stock bolt (no A4 stem bobbin), and a home-made soft-face bolt (GT Cyclone bolt with a 6-32 grub screw set in epoxy). Results: 11 ms dwell, 270 psi in, LPR 75 psi gave about 290 fps; at 13 ms dwell, 230–240 psi in gave about 280 fps, with no shoot-down on full auto. He expected the LPR could go no lower than 65–70 psi, and had a small leak at the flash-tank manifold o-rings. Versus the merged-tube build: less milling of the body, but more holes to plug and higher operating pressures.",
+    "sources": [
+      "angnenja"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Bonebrake Angel mods",
+    "type": "Mod",
+    "description": "Factory-era service: high-flow porting, LPR mod, valve mod, N-60 hammer and the Bonebrake bolt for LED, LCD and IR3.",
+    "sources": [
+      "angbone"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "IR3 factory manual: LPR setting",
+    "type": "How-to",
+    "description": "The LPR sits in the left front chamber and should read 95 psi with 500 psi into the second-stage reg. It is set by adding or removing shims under the brass piston, about 3.5 psi each. Pull the left end cap, fit a gauge adaptor, gas up and fire 6 dry shots to settle it before reading.",
+    "sources": [
+      "ir3man"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "IR3 factory manual: ram stroke and snap ring",
+    "type": "How-to",
+    "description": "Ram stroke: with the back plate and breech lock pin out, turn the ram clockwise only until the breech block just starts to resist opening. Snap ring: fire while turning the snap-ring screw clockwise until it stops firing, then back it out a quarter turn. Low-strength Loctite on the snap-ring screw.",
+    "sources": [
+      "ir3man"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "IR3 factory manual: 3Styla trigger",
+    "type": "How-to",
+    "description": "Three adjustments, done in order: pivot point (pin and lock screw), return stroke (recessed screw under the spring, clockwise shortens) and over-travel (front screw, counter-clockwise shortens). The opto board needs enough travel both ways to make and reset; keep the grip cheek on or strong light trips its safety lockout.",
+    "sources": [
+      "ir3man"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "IR3 factory manual: C.O.P.S. setup",
+    "type": "How-to",
+    "description": "Turn C.O.P.S. on, set SENS 12 and BAS 20, dry-fire and lower SENS until the gun slows to BAS speed, then load paint and fine-tune one level at a time; switching the hopper off should slow the rate. BAS 1–20 sets how long it waits for a ball (default 7). T.C.O.P.S. test: drop one ball in the breech and look for PASS.",
+    "sources": [
+      "ir3man"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "IR3 factory manual: pneumatics test",
+    "type": "How-to",
+    "description": "Gassed and live, lift the sight rail and hold the orange button on the 14-way valve with a pencil: it fires and the bolt stays forward until released. If that works but the trigger does not fire the gun, the fault is electronic.",
+    "sources": [
+      "ir3man"
+    ]
+  },
+  {
+    "markers": [
+      "angel"
+    ],
+    "name": "Virtue PMR rail board conversion",
+    "type": "How-to",
+    "description": "Step-by-step fit of a Virtue PMR rail board in LCD through G7 frames.",
+    "sources": [
+      "angpmr"
+    ]
+  },
+  {
+    "markers": [
+      "dm"
+    ],
+    "name": "LPR (front reg) mod",
+    "type": "Mod",
+    "description": "The key mod for early Matrixes: it drops bolt pressure from the full 140–180 psi operating pressure to cut chopping and forward bolt-stick.",
+    "sources": [
+      "mtxuber"
+    ]
+  },
+  {
+    "markers": [
+      "dm"
+    ],
+    "name": "Top hat mod and 530 mod",
+    "type": "Mod",
+    "description": "Bolt mods for DM4/5/6: the top hat mod trades a little smoothness for about a pod more efficiency; the 530 back-cap cut does the opposite.",
+    "sources": [
+      "dmmod",
+      "dmup5"
+    ]
+  },
+  {
+    "markers": [
+      "dm"
+    ],
+    "name": "QEV mod",
+    "type": "Mod",
+    "description": "A quick exhaust valve on the bolt sail line vents faster for lower dwell and quicker cycling.",
+    "sources": [
+      "dmqev"
+    ]
+  },
+  {
+    "markers": [
+      "dm"
+    ],
+    "name": "Boards, bolts and triggers",
+    "type": "Part",
+    "description": "Tadao and XSF DM4 chips; Evolve bolt kit; Shocktech and Custom Products ball-bearing triggers; Fire Ball Mountain Delrin triggers.",
+    "sources": [
+      "dm4parts",
+      "dm4faq"
+    ]
+  },
+  {
+    "markers": [
+      "dm"
+    ],
+    "name": "Setting the LPR and Hyper reg",
+    "type": "How-to",
+    "description": "Stock DM5: LPR in fully, then out 5 turns (about 70 psi); Hyper 2 about 2.5–3 turns out.",
+    "sources": [
+      "dm5lpr",
+      "dm4faq"
+    ]
+  },
+  {
+    "markers": [
+      "aka"
+    ],
+    "name": "SCM (\"soda can mod\") LPR and Sidewinder reg",
+    "type": "Part",
+    "description": "AKA's own low-pressure pneumatics regulator and vertical reg. AKA removes external adjusting knobs fitted by owners if the gun is sent in.",
+    "sources": [
+      "akaguide",
+      "akamanual",
+      "akaup"
+    ]
+  },
+  {
+    "markers": [
+      "aka"
+    ],
+    "name": "Eyes and eye covers",
+    "type": "Part",
+    "description": "Without eyes the Viking is capped around 13 bps and chops; WAS Evil Eyes and JMJ eye covers were the usual fix.",
+    "sources": [
+      "akaup"
+    ]
+  },
+  {
+    "markers": [
+      "aka"
+    ],
+    "name": "Tadao Ebisu USB board",
+    "type": "Part",
+    "description": "Drop-in board that runs both Viking (single solenoid) and Excalibur (dual solenoid) modes.",
+    "sources": [
+      "akaebisu"
+    ]
+  },
+  {
+    "markers": [
+      "aka"
+    ],
+    "name": "JMJ Razor trigger, WAS Wicked Switch, Matrix frame conversion",
+    "type": "Part",
+    "description": "",
+    "sources": [
+      "akaup"
+    ]
+  }
+]

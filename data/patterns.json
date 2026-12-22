@@ -1,0 +1,2864 @@
+[
+  {
+    "marker": "timmy",
+    "name": "Classic (Gen 1)",
+    "years": "2000–01",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Millennium-derived body with decoration block at rear, dual LPR housing. Pictured: blue-to-purple fade with a clear grip. Weight: 2.580 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "classic-timmy-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Limited / Special Edition (Gen 1)",
+    "years": "2001",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Listed by Bob Long alongside the Classic in 2002 press coverage.",
+    "sources": [
+      "lib"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "timmy",
+    "name": "Ripper 1",
+    "years": "2001",
+    "milled_by": "Jim Eaton (Eaton Machine)",
+    "quantity": "<250",
+    "confidence": "consensus",
+    "rare": false,
+    "note": "Fully milled body; no milling under the barrel tube. Limited fades. Pictured: gold-to-black fade on the Gen 1 frame.",
+    "sources": [
+      "gen3",
+      "lopez"
+    ],
+    "photos": [
+      "ripper1-left",
+      "ripper1-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "GZ (Ground Zero)",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 2 body on a .45 frame. Retail launched in dust grey or blue; polished red-black came later. Pictured: dust blue-grey, with the black window insert and stock grips.",
+    "sources": [
+      "gz",
+      "lib"
+    ],
+    "photos": [
+      "gz-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "2K2",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Base Gen 2; most common. Early ones shipped with SOB boards, later WAS. Pictured: gloss red with black accents and aftermarket Empire skull grips. Forum posters put it around 2.85 lb; not in the measured list.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "2k2-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Dragon",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Billet-machined; flowing body. Updated later as Dragon 2.5. Launched with the \"evolution of the species.\" ad, sold exclusively through National Paintball Supply; the ad shows a red-to-black fade with a silver frame overlay and spiked trigger guard. Pictured: green-to-black fade with dragon grip panels and the spiked trigger guard, plus the original ad. Weight (old style): 2.580 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "dragon-2k2-left",
+      "ad-dragon"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Ironmen",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Production run has 5–6 milled windows on the lower tube. Pictured: black-to-silver fade with raised IRONMEN lettering, a chain-link trigger guard and skull-engraved front block and grips.",
+    "sources": [
+      "lib",
+      "lopez"
+    ],
+    "photos": [
+      "ironmen-timmy-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Nor*Cal",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "12",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Ironmen body with a raised gold NOR★CAL badge. Count reported by a collector who owns one. Pictured: purple-to-silver fade.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "norcal-left",
+      "norcal-right"
+    ],
+    "image_search": "NorCal Intimidator Ironmen"
+  },
+  {
+    "marker": "timmy",
+    "name": "ECX",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: black-to-blue fade with long feathered cuts over the body, skull grips and a Shocktech-style ASA. Weight: 2.443 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "ecx-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Texas Storm",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: 2002 Texas Storm in gold, with angled feather cuts and slots along the top tube and a black scalloped frame plate. Reported around 2.85 lb (Bob Long site) or 2 lb 10 oz (manual); not in the measured list.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "texas-storm-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Lasoya (Gen 2)",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Redesigned again for Gen 3 as the 05 Lasoya. Pictured: 2002 Lasoya in a purple-to-black fade, with the scalloped skull frame plate engraved \"Intimidator\" and a gauge on the front block.",
+    "sources": [
+      "lib",
+      "gen3"
+    ],
+    "photos": [
+      "lasoya02-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Species",
+    "years": "2002–03",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Raised, root-like organic milling over the body. Often upgraded to a later frame (\"2K5'd\"). Pictured: black-to-silver fade on a later Bob Long frame with Empire grips. Weight: 2.330 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "species"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Z",
+    "years": "~2003",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Leftover GZ bodies on a clamshell frame after Ground Zero became NY Xtreme. Pictured: gloss red with polished chrome regulators, feed, trigger and window insert.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "z-timmy-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Shocktech (Gen 2)",
+    "years": "2002–03",
+    "milled_by": "Shocktech / Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: 2002 Shocktech, stripped down: gloss orange body and frame with black flame-cut side plates, trigger guard overlay and accents; and a gloss black example with the raised Shocktech logo at the rear, on a later frame with Bloodworks grips.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "shocktech02-left",
+      "shocktech02-parts"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Empire / 2K5 (Gen 2.5)",
+    "years": "2003–05",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 2 bodies with Gen 3-style frame and electronics. Empire milling: swept fins at the rear of the top tube and a diagonal sleeve cut at the front. Pictured: red-to-black fade with Empire grips and a Hybrid ASA. Weight: 2.414 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "empire05-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Dragon 2.5",
+    "years": "2003–05",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Update of the Gen 2 Dragon: the same flowing rib milling on an Empire frame (or sometimes a 2K5 frame) with Gen 3 front block and electronics. Pictured: gold and brown splash on a black Empire frame.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "dragon25-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Alias",
+    "years": "2004",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Base Gen 3; shorter body and bolt, LCD in grip. Pictured: gloss black with blue accents and Empire grips. Weight: 2.132 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "alias-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Naughty Dogs",
+    "years": "2004",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 3 with a large paw print milled at the rear and scattered spot pockets toward the front; the Hellwood is this body without the paw. Pictured: gloss gold with black accents. Weight: 2.131 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "naughty-dogs-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Russian Legion",
+    "years": "2004–05",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 3 body with clean, mostly unmilled sides and a Russian Legion flag jewel; team grips in red, white and blue. Pictured: gloss black with matching Russian Legion barrel and regulator. Factory catalog page: custom milled reg, anti-chop eyes, low-rise clamp feed, quick-release pin, custom Russian Legion milling, Snatch Grip, side-mounted LCD with Frenzy board, custom .45 grip panels. Catalog colours: black with red sleeve, black to red, black, black with blue sleeve, and silver with red, blue or black sleeve. A seller listing says 18 more were built in 2006 on the 2005 design (unverified). Weight: 2.173 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "rl18",
+      "tmwt"
+    ],
+    "photos": [
+      "russian-legion-right",
+      "catalog-russian-legion"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Atomix A-Bomb",
+    "years": "2004–05",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Listed in the 2005 Gen 3 operator's manual alongside the Dark and Ripper 2 / 2.5. Pictured: silver with blue sleeve, trigger and feed, with skull grip panels. Weight: 2.126 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "gen3man",
+      "tmwt"
+    ],
+    "photos": [
+      "abomb-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Dark",
+    "years": "2004–05",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 3 with angular, swept-back cuts and long slot windows on the side; sharp raised fin at the rear. Pictured: gloss red-to-black fade with aftermarket Empire skull grips. Weight: 2.232 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "dark-timmy-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "05 Lasoya",
+    "years": "2005",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 3 redesign of the Lasoya milling. Pictured: black-to-blue fade, with aftermarket Empire skull grips. Weight: 2.226 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "lasoya05-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "05 Shocktech",
+    "years": "2005",
+    "milled_by": "Shocktech / Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Its own Gen 3 milling, separate from the Lasoya. Pictured: dust silver with Shocktech badges, trigger guard, clamping feed and ASA, and Bob Long grips.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "shocktech05-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Ripper 2",
+    "years": "2005",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen 3 Ripper with deep slash milling and a Ripper jewel. Eaton has said Rippers after Gen 2 did not have his blessing. Pictured: black with blue accents. Weight: 2.088 lb new in box, with regulator, no barrel.",
+    "sources": [
+      "lib",
+      "tmwt"
+    ],
+    "photos": [
+      "ripper2"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Ripper 2.5",
+    "years": "2005",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Flowing wave milling across the body, distinct from the slash cuts of the Ripper 2. Pictured: black-to-pale-blue fade, with aftermarket Empire skull grips. Factory catalog page (identified as the 2.5 milling): custom milled reg, anti-chop eye, low-ride clamp feed, quick-release pin, Ripper milling, custom .45 frame with rubber grip; lead colour silver with red sleeve, plus about ten other factory colourways.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "ripper25",
+      "catalog-ripper25"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Ripper 3",
+    "years": "~2006–07",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Later Ripper milling on the Gen 4-era body: sweeping wave cuts with open slots through the lower tube. Year not yet confirmed. Pictured: gloss red with a clear red grip, black trigger and front block.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "ripper3-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Miami Rage D2 team Alias",
+    "years": "2005",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Alias body with long slot milling down the sides. Pictured: gloss red with black accents, fitted with aftermarket Hybrid Contract Killer grips.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "miami-rage-alias-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Prototype Ripper (two variants)",
+    "years": "2001",
+    "milled_by": "Jim Eaton",
+    "quantity": "~12",
+    "confidence": "consensus",
+    "rare": true,
+    "note": "Extra milling under the barrel tube above the LPR. One variant also has softer lower-tube milling and is mostly seen in black-to-lime fade. Pictured: dust purple, with the milled regulator housings and a grey frame.",
+    "sources": [
+      "proto",
+      "lib",
+      "gen3"
+    ],
+    "photos": [
+      "ripper-proto-left"
+    ],
+    "image_search": "prototype Ripper 1 intimidator"
+  },
+  {
+    "marker": "timmy",
+    "name": "Flame Intimidator",
+    "years": "~2002",
+    "milled_by": "Jim Eaton (designed by his brother)",
+    "quantity": "3",
+    "confidence": "insider",
+    "rare": true,
+    "note": "One raw prototype went to Bob Long; two finished bodies — red with black flames on nickel, and black-to-red fade. Confirmed by Eaton. Pictured: a black-to-red fade Flame body with raised flame milling, on a later frame with Empire grips.",
+    "sources": [
+      "flame"
+    ],
+    "photos": [
+      "flame-timmy-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Ripper 1.25",
+    "years": "~2003",
+    "milled_by": "Jim Eaton",
+    "quantity": "3",
+    "confidence": "insider",
+    "rare": true,
+    "note": "Prototypes. There is no Ripper 1.5: guns sold or listed as a \"1.5\" are 1.25s that were mislabelled. One reportedly sits in Bob Long's office. Pictured (old Photobucket photo, watermark left in place): blue with deep sweeping wave milling.",
+    "sources": [
+      "lopez",
+      "lib"
+    ],
+    "photos": [
+      "ripper125-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "GZ team guns, dust red-to-black",
+    "years": "2002",
+    "milled_by": "Bob Long for Ground Zero",
+    "quantity": "15 (+2)",
+    "confidence": "insider",
+    "rare": true,
+    "note": "15 red-to-black per a Bob Long tech, plus one gloss black and one gloss gold-to-black team gun.",
+    "sources": [
+      "gz"
+    ],
+    "photos": [],
+    "image_search": "Ground Zero GZ intimidator red black dust"
+  },
+  {
+    "marker": "timmy",
+    "name": "Prototype Ironmen",
+    "years": "2002",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Only 4 milled panels on the lower tube instead of 5–6. Pictured (old Photobucket photo, watermark left in place): black with raised IRONMEN lettering and a chain-link trigger guard.",
+    "sources": [
+      "lopez",
+      "lib"
+    ],
+    "photos": [
+      "ironmen-proto-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Prototype Lasoya",
+    "years": "2002",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Razor-sharp tail at the rear; production units were rounded off. Pictured: dust black with the sharp rear tail, red scalloped frame plate, trigger guard and accents.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "lasoya-proto-right"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Prototype Species",
+    "years": "~2002",
+    "milled_by": "Bob Long",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Three tells versus production: the body is about 0.25\" longer (it overhangs a full-size Empire frame at the rear); the skeleton milling differs, e.g. a gap between the \"spine\" and \"pelvis\" sections where they touch on a standard body; and the top is slotted so the bolt pulls straight out the back. Pictured: dark grey with gold-filled skeleton milling, on an Empire frame with skull grips.",
+    "sources": [
+      "lib"
+    ],
+    "photos": [
+      "species-proto-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Hellwood",
+    "years": "2005–06",
+    "milled_by": "Bob Long for Hellwood (France)",
+    "quantity": "14 built (40 bodies)",
+    "confidence": "insider",
+    "rare": true,
+    "note": "Naughty Dog body without the paw print. Bob Long said 40 bodies were cut, 14 reached the team; about 3 are known in the US. Pictured: black-to-pink fade with HELLWOOD engraved on the front of the body, with Naughty Dogs paw-print grips and an Assassins barrel.",
+    "sources": [
+      "lopez"
+    ],
+    "photos": [
+      "hellwood-left"
+    ]
+  },
+  {
+    "marker": "timmy",
+    "name": "Dragon, pewter fade",
+    "years": "2002",
+    "milled_by": "Bob Long",
+    "quantity": "12",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Anodize-only rarity (standard Dragon milling).",
+    "sources": [
+      "dragon12"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "V6",
+    "years": "1997",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pre-production; reversed (right-opening) breech. Briefly sold as the Brass Eagle 1455.",
+    "sources": [
+      "faq",
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "1996 Angel LED (first production)",
+    "years": "1996",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "The first production Angel. Usually identified by the push-button on/off on the regulator. Some histories put the LED launch in 1997, after the V6 pre-production guns.",
+    "sources": [
+      "angels",
+      "faq"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "1998 Angel LED",
+    "years": "1998",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Believed to be the first LED with the mini-reg.",
+    "sources": [
+      "angels",
+      "faq"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "99 SE LED",
+    "years": "1999",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Factory double trigger guard.",
+    "sources": [
+      "angels",
+      "faq"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Dark Angel LED",
+    "years": "1998–99",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Private label. Dark went on to mill the Dark LCDs.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Truth Series LED",
+    "years": "1998–99",
+    "milled_by": "Private label",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Alien Abduction LED",
+    "years": "1999",
+    "milled_by": "Private label",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Seen on a 1999 LED.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Stars and Stripes LED",
+    "years": "1998–99",
+    "milled_by": "Private label",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Eclipse Angel LED",
+    "years": "1998–99",
+    "milled_by": "Planet Eclipse",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Private label.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Adrenalin LED",
+    "years": "1998–99",
+    "milled_by": "Private label",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Cobra LED",
+    "years": "1998–99",
+    "milled_by": "Cobra",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Private label.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "2000 stock LCD (\"brick\")",
+    "years": "2000",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Plain brick body, black only.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "2000 C&C LCD",
+    "years": "2000",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Often misidentified as a 2002.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "2001 C&C LCD: \"Butterknife\" or \"Apollo\"",
+    "years": "2001–02",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "The 2001 cut & carved body came in two millings: \"Butterknife\", and \"Apollo\" with angel wings down the sides. Apollos sold into 2002, so they show up as both 2K1 and 2K2.",
+    "sources": [
+      "apollo",
+      "apollo2",
+      "angels"
+    ],
+    "photos": [],
+    "image_search": "Apollo Angel LCD paintball"
+  },
+  {
+    "marker": "angel",
+    "name": "2002 C&C LCD",
+    "years": "2002",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "\"Tattooed\" C&C LCD",
+    "years": "2002",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Barbed-wire tattoo milling.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [],
+    "image_search": "tattoo Angel LCD C&C barbwire"
+  },
+  {
+    "marker": "angel",
+    "name": "2003 LCD",
+    "years": "2003",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Uses the IR3 / Speed ram length.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "2003 LCD LE",
+    "years": "2003",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Seen in dust blue and black. Pictured: black, with Dye grips and a chrome blade trigger.",
+    "sources": [
+      "angels",
+      "pbv"
+    ],
+    "photos": [
+      "angel-lcd-le"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Fly LCD",
+    "years": "2001–02",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "WDP's own version of the Featherlight-style lightened body; the 2002 version is often called the Fly II.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Dark Angel LCD v1: teardrop",
+    "years": "2000",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Teardrop / slanted scallop cuts. Pictured: the earliest Dark LCD in green, and a 2000 Dark LCD in gunmetal.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "dark-lcd-early-left",
+      "dark-lcd-2000-right"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Dark Angel LCD v2: \"W\" milling",
+    "years": "2001–02",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Dark Angel LCD v3: flame",
+    "years": "2002",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Pictured: 2002 Dark LCD v3 in gold, with twisted-rope cuts along the side and scalloped pockets at the rear.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "dark-lcd-2002-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Cobra LCD",
+    "years": "2000–02",
+    "milled_by": "Cobra",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Boxier body than other LCD private labels.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Cobra Mamba LCD",
+    "years": "2000–02",
+    "milled_by": "Cobra",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Adrenalin LCD",
+    "years": "2000–02",
+    "milled_by": "Adrenalin",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: blue and purple splash anodizing, with a polished barrel back.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "adrenalin-lcd-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Adrenalin Feather LCD",
+    "years": "2000–02",
+    "milled_by": "Adrenalin",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Lightened Adrenalin body.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Impact LCD",
+    "years": "2000–02",
+    "milled_by": "Impact",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Impact's flame milling on the LCD body. Pictured: blue, with \"Feed Me\" engraved on the side.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "impact-lcd-right"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Ironmen LCD",
+    "years": "2000–02",
+    "milled_by": "Dye / Ironmen",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Element LCD v1",
+    "years": "2000–01",
+    "milled_by": "Element",
+    "quantity": "—",
+    "confidence": "claim",
+    "rare": false,
+    "note": "A milled-down brick body.",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Element LCD v2",
+    "years": "2001–02",
+    "milled_by": "Element",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "IR3 / IR3 C&C / IR3 Fly",
+    "years": "2002",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "angels",
+      "faq"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Rocky Cagnoni / Class / Dark IR3",
+    "years": "2002–03",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: a Dark IR3, black fading to champagne, with twisted flutes on the rear of the body and the foregrip; and a Rocky Cagnoni IR3 in polished blue and black.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "dark-ir3-right",
+      "rocky-ir3-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Impact IR3 / Mamba IR3",
+    "years": "2002–03",
+    "milled_by": "Impact / Cobra",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: a Dynasty Cobra Mamba IR3 in teal, with Dynasty lettering cut into the lower body.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "dynasty-mamba-ir3-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "03–04 Speed / Euro Speed / Speed Demon",
+    "years": "2003–04",
+    "milled_by": "WDP / Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: a 2003 Speed in blue, with stock grips and a chrome trigger.",
+    "sources": [
+      "angels",
+      "faq"
+    ],
+    "photos": [
+      "speed03-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "2005 Speed",
+    "years": "2005",
+    "milled_by": "WDP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: blue, with black frame and foregrip and the stock Angel grips.",
+    "sources": [
+      "angels"
+    ],
+    "photos": [
+      "speed05-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Full Force Factory A4 Fly",
+    "years": "~2004",
+    "milled_by": "WDP for the Full Force team",
+    "quantity": "13",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Team-issue A4 Fly; 13 made, per a collector who owns one. Pictured: teal-to-gold fade with the Full Force logo cut into the rear of the body.",
+    "sources": [],
+    "photos": [
+      "a4fly-fullforce-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Rasta A4 Fly",
+    "years": "~2004",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Pictured: gold fading to red, with leaf graphics across the body.",
+    "sources": [],
+    "photos": [
+      "a4fly-rasta-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "\"The GAT\"",
+    "years": "—",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Details still being confirmed. Pictured: black body with orange-and-red marbled accents and \"The GAT\" skull-and-crossbones grip panels.",
+    "sources": [],
+    "photos": [
+      "angel-gat-left"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Millennium SE (\"2000 A.D.\", gold)",
+    "years": "2000",
+    "milled_by": "WDP",
+    "quantity": "100",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Gold LCD with raised \"2000 AD\" lettering milled into the rear of the body, often listed separately as the \"2000 A.D. Angel\" but the same gun. Numbered \"1/100\" by sellers. One older claim of 50 each in three colors (~150) is unverified. Pictured: with an Infinity barrel.",
+    "sources": [
+      "pbv",
+      "ad"
+    ],
+    "photos": [
+      "angel-2000ad-right"
+    ]
+  },
+  {
+    "marker": "angel",
+    "name": "Joy Division milled LCD",
+    "years": "~2002",
+    "milled_by": "Joy Division",
+    "quantity": "~8",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Forum suggestion only.",
+    "sources": [
+      "jd"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Ripper Angel LCD",
+    "years": "early 2000s",
+    "milled_by": "Jim Eaton",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Built to order: the owner had to supply a 2000 brick body and pay about US$1,000 for the body and breech machining. Eaton milled Ripper-style Angels as well as Intimidators and cockers.",
+    "sources": [
+      "pbv"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "angel",
+    "name": "Bonebrake 2K LCD",
+    "years": "2000",
+    "milled_by": "Dan Bonebrake",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "",
+    "sources": [
+      "pbv"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Unmilled / Half mill / Full mill",
+    "years": "2003–04",
+    "milled_by": "AKA",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "AKA's own patterns. AKA still listed 04 unmilled bodies in stock years later. Pictured: 2003 unmilled Viking in black, with smoke wraparound grips.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "viking-unmilled-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Crusader",
+    "years": "2003–04",
+    "milled_by": "JMJ Concepts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Featherlite (swirl / smooth)",
+    "years": "2002–04",
+    "milled_by": "JMJ Concepts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Retail about $1,175 for the Viking in late 2002. Pictured: a swirl Featherlite in blue, and a smooth one in red.",
+    "sources": [
+      "aka",
+      "jmj"
+    ],
+    "photos": [
+      "jmj-swirl-viking-left",
+      "featherlite-viking-2-right"
+    ],
+    "image_search": "JMJ Featherlite Viking"
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Highlander",
+    "years": "2003–04",
+    "milled_by": "Action Pursuit Paintball",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Action Pursuit Paintball (Greeley, CO). Per the original ads: base price $1,325 for the Viking and $1,799 for the Excalibur in hard anodized black, blue, red or grey; polished anodizing +$200, fades +$225. Stock kit: WAS board and eyes, match-anodized SCM, no-rider clamping feedneck and eye covers, razor-blade trigger, sticky grips, and a 14\" titanium Longbow barrel. Claimed about 1 lb lighter than stock. The Viking came open- or closed-bolt. Dust grey is described as among the hardest Vikings to find.",
+    "sources": [
+      "aka",
+      "hl"
+    ],
+    "photos": [
+      "ad-highlander",
+      "ad-highlander-web"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Bonebrake",
+    "years": "2004",
+    "milled_by": "Dan Bonebrake",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: red and blue splash anodizing, with \"Bonebrake\" raised on the body.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "bonebrake-viking-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Immortal",
+    "years": "2003–04",
+    "milled_by": "On Target Entertainment (OTE)",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "On Target Entertainment's first signature marker, in an \"Immortal Series\" that also listed the Excalibur and Merlin. Per OTE's original page: built to order, anodized to the customer's spec in hard or soft anodizing, satin or polished, so no two are alike. $1,149.95 in one colour and about $1,249.95 multi-colour, with a gun bag, Javelin barrel and barrel cozy; turnaround 2 to 8 weeks. Pictured: polished blue.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "immortal-viking-left",
+      "ad-immortal"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Streamline",
+    "years": "2003–04",
+    "milled_by": "Splatt Attack",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: PBX",
+    "years": "2002–03",
+    "milled_by": "Paintballistix",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: DC (2004 / 2005)",
+    "years": "2004–05",
+    "milled_by": "Destructive Customs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: DC FSP",
+    "years": "2004",
+    "milled_by": "Destructive Customs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: DC APL",
+    "years": "2004",
+    "milled_by": "Destructive Customs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Also cut on Excaliburs. Pictured: red, with a matching barrel.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "dc-apl-viking-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: DCFLS / Super FSP",
+    "years": "2004",
+    "milled_by": "Destructive Customs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Listed with the guide's \"others\".",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: DC \"Lifesaver\" (DCLS)",
+    "years": "2004",
+    "milled_by": "Destructive Customs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Pictured: gold, with white grips.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "dcls-viking-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: DC-FSP Highlander",
+    "years": "2004",
+    "milled_by": "Destructive Customs on a Highlander",
+    "quantity": "1 of 25 milled",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Owner says 25 2004 Vikings got this pattern; his is the only DC-milled Highlander. Pictured: dust grey, with Hybrid wood-pattern grip panels.",
+    "sources": [
+      "haywood"
+    ],
+    "photos": [
+      "fsp-highlander-left",
+      "fsp-highlander-2-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Rollout",
+    "years": "2004",
+    "milled_by": "Team / JMJ",
+    "quantity": "10–25",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Team guns. One former member says 10 (7 black, 3 pewter); another recalls ~25 built and ~21 surviving anodizing. Pictured: black, with \"Rollout\" raised on the body.",
+    "sources": [
+      "rollout",
+      "aka"
+    ],
+    "photos": [
+      "rollout-viking-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: JMJ Factory / Darkmatter",
+    "years": "2004",
+    "milled_by": "JMJ Concepts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Pictured: a Dark Matter in polished black, with \"DARK MATTER\" raised on the body; and a JMJ Factory in black, with the JMJ logo and \"FACTORY\" raised on the body.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "darkmatter-viking-left",
+      "jmj-factory-viking-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: JMJ Super Featherlite",
+    "years": "2004",
+    "milled_by": "JMJ Concepts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Described by a long-time AKA owner as never seen another.",
+    "sources": [
+      "sfl"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Valhalla",
+    "years": "2003–05",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "\"Valhalla\" is cut in Greek-style letters on top of the body. Pictured: black.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "valhalla-viking-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: BWAC / Sam Rhodes",
+    "years": "2003–05",
+    "milled_by": "Various",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Small-shop patterns in the guide's \"others\"; essentially one-offs to tiny batches.",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Viking: Tarantula",
+    "years": "2004–05",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Pictured: black, with a crest logo at the rear of the body. The front of the lower tube is stamped \"Licensed to Destructive Customs LLC under patents 5904133, 6213111, 6227187\".",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "tarantula-viking-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Unmilled / Half mill / Full mill",
+    "years": "2000–04",
+    "milled_by": "AKA",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "No 2004 full-mill Excal is listed. Pictured: an unmilled Excalibur in black.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "excal-unmilled-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Featherlite (swirl / smooth)",
+    "years": "2002–04",
+    "milled_by": "JMJ Concepts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "About $1,725 retail in late 2002. Pictured: red and silver splash anodizing.",
+    "sources": [
+      "aka",
+      "jmj"
+    ],
+    "photos": [
+      "featherlite-excal-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Crusader",
+    "years": "2004",
+    "milled_by": "JMJ Concepts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Highlander",
+    "years": "2004",
+    "milled_by": "Action Pursuit Paintball",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Sold alongside the Viking Highlander; see that entry for the kit and pricing.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "ad-highlander",
+      "ad-highlander-web"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Streamline",
+    "years": "2003–04",
+    "milled_by": "Splatt Attack",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: red and black marbled hydro-style finish, with a clear grip frame; and a gold-to-blue marbled one, polished.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "streamline-excal-left",
+      "streamline-excal-2-right"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: PBX",
+    "years": "2002–03",
+    "milled_by": "Paintballistix",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pictured: dust pewter with flowing wave cuts at the rear of the body and a silver cocking handle.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "excal-pbx-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: DC APL",
+    "years": "2004",
+    "milled_by": "Destructive Customs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Bonebrake",
+    "years": "2004",
+    "milled_by": "Dan Bonebrake",
+    "quantity": "28",
+    "confidence": "insider",
+    "rare": true,
+    "note": "29 bodies came from JMJ; 28 went to Bonebrake for the Pan Am build, the 29th to Mr V. Per the builder. Pictured: black, with the Bonebrake \"B\" logo at the rear of the body.",
+    "sources": [
+      "bb",
+      "aka"
+    ],
+    "photos": [
+      "bonebrake-excal-left"
+    ],
+    "image_search": "Bonebrake Excalibur AKA"
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Immortal",
+    "years": "2003",
+    "milled_by": "On Target Entertainment",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "So scarce the AKA guide author had no photo and asked for one. OTE's Immortal Series page (shown, with the Viking) lists the Excalibur; see the Viking Immortal entry for how they were built.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "ad-immortal"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Sam Rhodes",
+    "years": "—",
+    "milled_by": "Sam Rhodes",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Small-shop milling. Pictured: silver, with a matching barrel and black wraparound grips.",
+    "sources": [
+      "aka"
+    ],
+    "photos": [
+      "sam-rhodes-excal-left"
+    ]
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: 2002 Jackal",
+    "years": "2002",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Edge / Icebox",
+    "years": "2002–03",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "aka",
+    "name": "Excalibur: Ultralite",
+    "years": "—",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Very light but known to leak.",
+    "sources": [
+      "aka"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "pVI \"shoebox\" Shocker",
+    "years": "1996–97",
+    "milled_by": "pneuVentures for Smart Parts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pre-Sport; Eclipse also customised these.",
+    "sources": [
+      "shist"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "Shocker Sport (4x4, Turbo, V-Sport)",
+    "years": "1998–2002",
+    "milled_by": "Smart Parts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "External milling changed several times, notably in 2000. Discontinued 31 Dec 2002. The base model was a right-feed 4x4-board gun with a bottomline Max-Flo for $700; a powerfeed (air assist) or vertical-feed body cost $100 more, and a colour other than black gloss $75 more (mostly solid gloss, a few batches of factory fades). Pictured: a 2000 base model in black.",
+    "sources": [
+      "shist",
+      "zd"
+    ],
+    "photos": [
+      "zd-sport-base-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Eclipse Shocker",
+    "years": "2000–02",
+    "milled_by": "Planet Eclipse / Smart Parts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The only truly custom-milled Shocker Sport, with Eclipse jewel and upgrades. Pictured: oil-slick finish, both sides.",
+    "sources": [
+      "zd"
+    ],
+    "photos": [
+      "zd-eclipse-sport-left",
+      "zd-eclipse-sport-right"
+    ],
+    "image_search": "Eclipse Shocker Sport Planet Eclipse"
+  },
+  {
+    "marker": "shocker",
+    "name": "Dream Shocker",
+    "years": "2001–02",
+    "milled_by": "Smart Parts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Standard milling; upgraded parts only. Pictured: gold.",
+    "sources": [
+      "zd"
+    ],
+    "photos": [
+      "zd-dream-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Planet Shocker",
+    "years": "2002–03",
+    "milled_by": "Smart Parts (leftover Eclipse bodies)",
+    "quantity": "~200",
+    "confidence": "consensus",
+    "rare": false,
+    "note": "Eclipse-milled bodies without the jewel or Eclipse internals, cleared through paintballgear.com. Pictured: green.",
+    "sources": [
+      "planet",
+      "zd"
+    ],
+    "photos": [
+      "zd-planet-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Base model SFT ('03 Shocker)",
+    "years": "2003–06",
+    "milled_by": "Smart Parts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The stock single-tube SFT body with milled Shocker logos, also called the '03 Shocker: the same gun under two names. It was the template every private label started from; tube diameters vary between milling patterns.",
+    "sources": [
+      "zp_base",
+      "zdidx",
+      "wp03"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "Shocktech SFT",
+    "years": "2004–06",
+    "milled_by": "Shocktech (shocktechusa.com)",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "One of the most popular PLs, and unusual because Shocktech milled many of the parts itself: clamping feed, roomier frame, Shocktech trigger and vertical reg, bottomline ASA with micro drop rail, integrated Snatchgrip, Autococker barrel threads. Body kits sold for $250. Early ones shipped with a stock frame, vertical adapter and trigger. Body milling will not take some bolts.",
+    "sources": [
+      "zp_shocktech"
+    ],
+    "photos": [
+      "zd-shocktech-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Dynasty SFT (2005 / 2006)",
+    "years": "2005–06",
+    "milled_by": "Smart Parts for San Diego Dynasty",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Separate 2005 and 2006 versions. The 2005 has the Dynasty logo milled into the side; the 2006 has boxier panel milling with a raised Dynasty badge. Pictured: 2005 in gloss blue on a black frame; 2006 in dust grey with black and gold splash, fitted with a Ton Ton frame and Hybrid West Coast Kings grips. The 2006 (slimmer, more intricate milling) replaced the 2005 late in 2005; see the Waffle entry for the first batch.",
+    "sources": [
+      "sft",
+      "zp_dynasty",
+      "zp_dynasty06"
+    ],
+    "photos": [
+      "dynasty-sft-05",
+      "zd-dynasty05-right",
+      "dynasty-sft-06",
+      "zd-dynasty06-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Dark SFT",
+    "years": "2004–06",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Warped Sportz private label with its own body milling. Pictured: silver, with aftermarket Hybrid East Coast Killers grips; red and silver example from ZDSPB.",
+    "sources": [
+      "sft",
+      "zp_dark"
+    ],
+    "photos": [
+      "dark-sft",
+      "zd-dark-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Nasty X SFT",
+    "years": "early 2004",
+    "milled_by": "Paintballwholesalers.com",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The first private-label SFT on sale. Few custom parts: Nasty trigger, Nasty milled vertical reg, A-Plus Anodizing clamping feedneck.",
+    "sources": [
+      "zp_nasty",
+      "sft"
+    ],
+    "photos": [
+      "zd-nasty-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Toxic SFT",
+    "years": "2004",
+    "milled_by": "Toxicperformance.com",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The second private-label Shocker. Stainless-insert Freak barrel, CCM feedneck. Pictured: dust olive/pewter.",
+    "sources": [
+      "zp_toxic",
+      "sft"
+    ],
+    "photos": [
+      "toxic-sft-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Strange SFT",
+    "years": "2004",
+    "milled_by": "Team Strange / Strangear.com",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Early PL with few custom parts: Strange trigger, milled reg and vertical reg. A separate piece of aluminium is screwed onto the top rear of the body because the cosmetics were too big for the body blank. Pictured: Detroit Strange, gloss pewter.",
+    "sources": [
+      "zp_strange",
+      "sft"
+    ],
+    "photos": [
+      "strange-sft-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Freeflow SFT",
+    "years": "2004–05",
+    "milled_by": "Freeflow Technologies",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Freeflow went out of business in 2005; Smart Parts finished the leftover markers and sold them through other retailers. Freeflow milled frame, trigger and vertical reg. Body milling will not take some bolts.",
+    "sources": [
+      "zp_freeflow",
+      "sft"
+    ],
+    "photos": [
+      "zd-freeflow-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Ton Ton SFT",
+    "years": "2005–06",
+    "milled_by": "Team Tonton Flinguers (France)",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Heavier than most Shockers but widely stocked by SP distributors. Clamshell-style frame with a bigger trigger guard, Tonton trigger and milled vertical reg, Q-Lock feedneck, S-rail mount. Pictured: dust red.",
+    "sources": [
+      "zp_tonton",
+      "sft"
+    ],
+    "photos": [
+      "zd-tonton-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Octane SFT",
+    "years": "2004",
+    "milled_by": "Badlands Paintball",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "One of the first PLs. Subtle contours, CCM neck, Octane trigger, 10° vertical adapter with gauge, milled vertical reg, integrated bottomline.",
+    "sources": [
+      "zp_octane",
+      "sft"
+    ],
+    "photos": [
+      "zd-octane-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Karnage SFT",
+    "years": "2005–06",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Listed among the scarcer PLs; no ZDSPB page yet.",
+    "sources": [
+      "sft"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "Hybrid SFT",
+    "years": "2004–06",
+    "milled_by": "Hybrid Technologies",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Hybrid Technologies private label: etched logo pattern on the rear of the body, Hybrid-branded grips, frame and ASA. Pictured: gloss red; silver example from ZDSPB.",
+    "sources": [
+      "sft",
+      "zp_hybrid"
+    ],
+    "photos": [
+      "hybrid-sft",
+      "zd-hybrid-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "HSW Superlite",
+    "years": "2000",
+    "milled_by": "HyperSportWorks",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Custom-milled and anodized; sold in 2000 only.",
+    "sources": [
+      "zd"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "Tiger Shocker (Diablo Direct)",
+    "years": "~2001",
+    "milled_by": "Diablo Direct, Sweden",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Modified Eclipse bodies, not factory. Pictured: black with white tiger-stripe finish.",
+    "sources": [
+      "zd"
+    ],
+    "photos": [
+      "zd-tiger-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Quickshot SFT",
+    "years": "2004–06",
+    "milled_by": "Smart Parts for Quickshot",
+    "quantity": "~25",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Known from its private-label bolt guide; ZDSPB lists it as rare, about 25 made. Pictured: black and gold.",
+    "sources": [
+      "zdfire"
+    ],
+    "photos": [
+      "quickshot-sft-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "G-Max SFT",
+    "years": "2005",
+    "milled_by": "CCM, Garrett Maxwell and Smart Parts",
+    "quantity": "5",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Prototyped in 2005; a handful of pre-production guns were assembled but it was never sold. The lightest SP Shocker body, close to an \"ultralite\". Bob Long Intimidator eye covers and detents (but SFT eyes), Autococker barrel threads, CCM frame, neck and vertical, Bob Long reg.",
+    "sources": [
+      "zp_gmax",
+      "sft"
+    ],
+    "photos": [
+      "zd-gmax-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Pre-Cup Strange SFT",
+    "years": "Oct 2003",
+    "milled_by": "Smart Parts for Team Strange",
+    "quantity": "~7",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Unofficial name. Unveiled and used by Team Strange at the October 2003 World Cup: base-model milling with Strange logos in place of the Shocker logos, milled shallow so the body is closed, with no fire-chamber windows. Technically the first PL Shocker and the rarest by count.",
+    "sources": [
+      "zp_strange04",
+      "sft"
+    ],
+    "photos": [
+      "zd-precup-strange-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Miami Effect SFT",
+    "years": "2005",
+    "milled_by": "—",
+    "quantity": "48",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Black and gold, Philly board.",
+    "sources": [
+      "sft"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "Dynasty Waffle SFT",
+    "years": "late 2005",
+    "milled_by": "Smart Parts for San Diego Dynasty",
+    "quantity": "49",
+    "confidence": "claim",
+    "rare": true,
+    "note": "The first batch of the 06 Dynasty body, with a waffle-like pattern milled under the body. The public hated it, so the waffle was dropped before any more bodies were cut; some went to Dynasty players.",
+    "sources": [
+      "zp_dynasty06waffle",
+      "sft"
+    ],
+    "photos": [
+      "zd-dynasty-waffle-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Base model NXT",
+    "years": "2007–08",
+    "milled_by": "Smart Parts",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The starting point for every NXT PL: roller-bearing four-point trigger, NXT vertical reg, HE bolt, 14\" All American barrel, beam-break eyes behind concealed eye covers, Nerve NXT board, removable Snatchgrip, Impulse barrel threads.",
+    "sources": [
+      "zn_base"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "shocker",
+    "name": "Naughty Dogs NXT",
+    "years": "2007",
+    "milled_by": "Team Naughty Dogs",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The first private-label NXT. One-piece frame and Snatchgrip with a bigger trigger guard, ND trigger and milled vertical reg, Q-Lock neck, Autococker threads. Closed body that takes any bolt kit. Pictured: blue with a clear grip.",
+    "sources": [
+      "zn_nd"
+    ],
+    "photos": [
+      "nxt-nd-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Evil NXT",
+    "years": "2007–08",
+    "milled_by": "Evil",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Short run. Evil milled vertical adapter and bolt guide, Evil trigger and Snatchgrip; takes standard .45 or DM4/5 grips. Body takes any bolt kit. Pictured: black.",
+    "sources": [
+      "zn_evil"
+    ],
+    "photos": [
+      "nxt-evil-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Russian Legion NXT",
+    "years": "2007–08",
+    "milled_by": "Russian Legion",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Sold through most big SP retailers. RL \"piping\" on the trigger guard, Snatchgrip and Q-Lock; tool-free removable bolt guide; milled body that will not take some bolt kits. Not the 2002–03 \"Legion Shocker\" prototype. Pictured: black and red.",
+    "sources": [
+      "zn_rl"
+    ],
+    "photos": [
+      "nxt-rl-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Dynasty NXT",
+    "years": "2007–08",
+    "milled_by": "Smart Parts for San Diego Dynasty",
+    "quantity": "~2,500",
+    "confidence": "consensus",
+    "rare": false,
+    "note": "NXT version of the 06 Dynasty SFT and the most common NXT. Removable silver Dynasty coin set into the body; Dynasty frame, trigger and vertical adapter. Mostly Nerve NXT boards, though later ones shipped with Tadao M7s. Pictured: black.",
+    "sources": [
+      "zn_dynasty"
+    ],
+    "photos": [
+      "nxt-dynasty-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Shocktech NXT",
+    "years": "2007–08",
+    "milled_by": "Shocktech",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Body cosmetics milled by Shocktech rather than Smart Parts. Shocktech neck, reg, bottomline, Snatchgrip, trigger and vertical adapter; bigger trigger guard. Pictured: blue with a silver barrel.",
+    "sources": [
+      "zn_shocktech"
+    ],
+    "photos": [
+      "nxt-shocktech-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Hybrid NXT",
+    "years": "2007–08",
+    "milled_by": "Hybrid Technologies",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "NXT version of the Hybrid \"Traitor\" Shocker. Hybrid frame with one-piece Snatchgrip, clamping neck (sometimes a Q-Lock instead), grips, bolt guide and bottomline. Pictured: dust red with West Coast Kings grips.",
+    "sources": [
+      "zn_hybrid"
+    ],
+    "photos": [
+      "nxt-hybrid-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Octane NXT",
+    "years": "2007–08",
+    "milled_by": "Octaneshocker.com",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Octane NXT trigger, milled vertical reg and bolt guide, Octane Snatchgrip and ergonomic frame. Pictured: dust red.",
+    "sources": [
+      "zn_octane"
+    ],
+    "photos": [
+      "nxt-octane-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Nasty NXT",
+    "years": "2007–08",
+    "milled_by": "Paintballwholesalers.com",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The Nasty name returns: spoon trigger, hump in the trigger guard for finger room, Nasty vertical adapter and bolt guide, Impulse-threaded Freak. Body takes any bolt kit. Pictured: dust silver.",
+    "sources": [
+      "zn_nasty"
+    ],
+    "photos": [
+      "nxt-nasty-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Ton Ton NXT",
+    "years": "2008",
+    "milled_by": "Team Tonton Flinguers",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "One of the last NXTs. Signature \"finger hook\" under the trigger guard, 15° vertical adapter, Russian Legion bolt guide, closed body. Pictured: olive.",
+    "sources": [
+      "zn_tonton"
+    ],
+    "photos": [
+      "nxt-tonton-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Strange NXT",
+    "years": "2008",
+    "milled_by": "Team Strange",
+    "quantity": "low",
+    "confidence": "claim",
+    "rare": false,
+    "note": "The last NXT released, so only a few batches were made. 10° vertical adapter with a front gauge, Strange trigger shoe and Snatchgrip, closed body. Pictured: dust red.",
+    "sources": [
+      "zn_strange"
+    ],
+    "photos": [
+      "nxt-strange-right"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Tremor NXT",
+    "years": "2007–08",
+    "milled_by": "Smart Parts for Team Tremor",
+    "quantity": "100",
+    "confidence": "consensus",
+    "rare": true,
+    "note": "Planned as a limited run of 100, team guns included, so resale has always been high. Knurled Tremor vertical reg, Tremor Snatchgrip and trigger, hump in the trigger guard. Pictured: black, with aftermarket Hybrid NBK grips.",
+    "sources": [
+      "zn_tremor"
+    ],
+    "photos": [
+      "nxt-tremor-left"
+    ]
+  },
+  {
+    "marker": "shocker",
+    "name": "Stoned Assassins SFT",
+    "years": "2005",
+    "milled_by": "—",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "\"Mexican\" fade is the rare one.",
+    "sources": [
+      "sft"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Ego 05 (base)",
+    "years": "late 2004–05",
+    "milled_by": "Planet Eclipse",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "First Planet Eclipse marker, built around an adapted E-Blade frame. Four factory fades in the first year: blue/silver and red/silver, plus two FirstCall fades (below).",
+    "sources": [
+      "blog05",
+      "redjin"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "XSV Ego 05",
+    "years": "2005",
+    "milled_by": "Planet Eclipse for XSV",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Seen by collectors as the forerunner of the SL66.",
+    "sources": [
+      "xsv0506",
+      "pbv05"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Pev's Ego 05",
+    "years": "2005",
+    "milled_by": "Pev's Paintball",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "pbv05"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Mantis Ego 05 / 06",
+    "years": "2005–06",
+    "milled_by": "Planet Eclipse for Team Mantis",
+    "quantity": "~70 (05)",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Its own body milling, its own bolt, and a Star trigger frame with a mantis on the back. Colors include green/yellow, yellow/green, black with green and green/black dust. Late 2006 units used the 05 body and milling with an 06 Star frame and internals from the factory. Seller counts: about 70 for the 2005 team run, 112 in black/lime (06), 30 in mint/lime green.",
+    "sources": [
+      "mantis05",
+      "mantis06",
+      "mantis1",
+      "mantis30"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Nexus Ego 05 / 06",
+    "years": "2005–06",
+    "milled_by": "Planet Eclipse for London Nexus",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Team colors varied by batch.",
+    "sources": [
+      "pbv05",
+      "nexus"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Ego 06 (base)",
+    "years": "2006",
+    "milled_by": "Planet Eclipse",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "E-Blade frame further integrated; shorter bolt and longer regulator for lower operating pressure; improved board.",
+    "sources": [
+      "blog06"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Dark Ego 06",
+    "years": "2006",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Warped Sportz private label with its own body milling. A black/gold \"Texas Tea\" version was made for DSS Paintball. Pictured: dust silver with Eclipse grips.",
+    "sources": [
+      "redjin",
+      "turpid"
+    ],
+    "photos": [
+      "dark-ego06-right"
+    ]
+  },
+  {
+    "marker": "ego",
+    "name": "XSV Ego 06",
+    "years": "2006",
+    "milled_by": "Planet Eclipse for XSV",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Asymmetrical 3D milling, different on each side; XSV shield, lettering and star. Only a short run before PE moved XSV production to the SL66 — some collectors say every 06 XSV is an SL66. Pictured: dust gold with black splash.",
+    "sources": [
+      "redjin",
+      "p8xsv"
+    ],
+    "photos": [
+      "xsv-ego06-right"
+    ]
+  },
+  {
+    "marker": "ego",
+    "name": "Pev's Ego 06",
+    "years": "2006",
+    "milled_by": "Pev's Paintball",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Pev's jewel on the side of the body. Pictured: dust tan with black accents and aftermarket Hybrid Contract Killer grips.",
+    "sources": [
+      "turpid"
+    ],
+    "photos": [
+      "pevs-ego06-right"
+    ]
+  },
+  {
+    "marker": "ego",
+    "name": "Maniac Ego 06",
+    "years": "late 2006",
+    "milled_by": "Planet Eclipse",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Late Ego 06 edition: Maniac board with 25 bps capped ramping, SL66 ASA, 2-piece Shaft barrel, Star HPR and C-lever feedneck. Several limited colors, including Origin.",
+    "sources": [
+      "maniac"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "SL66 (pro Ego 06)",
+    "years": "2006",
+    "milled_by": "Planet Eclipse",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "The more expensive \"pro\" Ego 06, with extensive milling, new board features and a new bolt. Serial prefixes mark the edition (X = XSV, B = Bushwhackers).",
+    "sources": [
+      "blog06",
+      "slreg"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "XSV SL66",
+    "years": "2006–07",
+    "milled_by": "Planet Eclipse for XSV",
+    "quantity": "700+",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Serials run at least to X0720 in an owner registry, so 700+ is a floor. Telford and other player colorways were sold to the public.",
+    "sources": [
+      "slreg",
+      "sl66b"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Bushwhacker SL66",
+    "years": "2006",
+    "milled_by": "Planet Eclipse for Bushwhackers",
+    "quantity": "~100+",
+    "confidence": "claim",
+    "rare": false,
+    "note": "Serials reach at least B0097 in an owner registry. Bushwhackers \"B\" logo milled into the rear. Some shops swapped parts between the red and yellow versions. Pictured: gloss gold with red accents.",
+    "sources": [
+      "slreg",
+      "sl66b",
+      "turpid"
+    ],
+    "photos": [
+      "sl66-ego06-left"
+    ]
+  },
+  {
+    "marker": "ego",
+    "name": "FirstCall 1/100 fades (red/black, blue/black)",
+    "years": "2005",
+    "milled_by": "Planet Eclipse for FirstCall Paintball",
+    "quantity": "100 each",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Base color anodized first, then the black fade over it, so wear shows the color through. The red/black is called the hardest of the four 05 fades to find.",
+    "sources": [
+      "redjin"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Mark Parris Christmas Ego",
+    "years": "2005",
+    "milled_by": "Planet Eclipse",
+    "quantity": "1",
+    "confidence": "consensus",
+    "rare": true,
+    "note": "Listed as a unique factory Ego in the PBNation rare Ego gallery.",
+    "sources": [
+      "egogal"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Krypton Ice SL66",
+    "years": "2006–07",
+    "milled_by": "Planet Eclipse for XSV",
+    "quantity": "20",
+    "confidence": "claim",
+    "rare": true,
+    "note": "Alternate version of Nicky Cuba's Ice Cuba edition; shipped in the team aluminum case.",
+    "sources": [
+      "redjin",
+      "sl66k"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "ego",
+    "name": "Player SL66s (Cuba, Telford, Vegas, Get'em'out and others)",
+    "years": "2006",
+    "milled_by": "Planet Eclipse",
+    "quantity": "1 each (player gun)",
+    "confidence": "consensus",
+    "rare": true,
+    "note": "The rare Ego gallery lists each player's own gun as unique. Some colorways, such as Ice Cuba and Telford, were also sold as retail runs, so check serials.",
+    "sources": [
+      "egogal",
+      "slreg"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "Airtech Matrix",
+    "years": "2000",
+    "milled_by": "Airtech (via Diablo)",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Shown at World Cup 2000. No eyes, no LPR.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "Gen-E base LED / LCD",
+    "years": "2002–03",
+    "milled_by": "Gen-E",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Single colors, gloss or dust.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "NYX Matrix (3 gens)",
+    "years": "2002–04",
+    "milled_by": "Gen-E / Dye bodies",
+    "quantity": "~1,000–1,200",
+    "confidence": "consensus",
+    "rare": false,
+    "note": "Raised skull and X milling; gen 3 (2004) pocketed and most limited.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": [],
+    "image_search": "NYX Matrix paintball skull"
+  },
+  {
+    "marker": "dm",
+    "name": "Toxic Matrix (3 gens)",
+    "years": "2002–04",
+    "milled_by": "Gen-E / Toxic Performance",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Liquid-swirl lines. Gen 1 eyeless; gen 2 CNC with eyes.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "FreeFlow Trauma (2 gens)",
+    "years": "2002–03",
+    "milled_by": "FreeFlow",
+    "quantity": "~150–200 per gen",
+    "confidence": "consensus",
+    "rare": false,
+    "note": "Built in batches of 10; \"Baltimore Trauma\" milled on sides.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "The Matrix Center (TMC)",
+    "years": "2002+",
+    "milled_by": "TMC",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Gen-E bodies.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "Dye Matrix LCD (\"DM3\")",
+    "years": "2003",
+    "milled_by": "Dye (Gen-E body)",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "Plain body; teardrop or slot milled on the trigger frame. \"DM3\" name came after the DM4.",
+    "sources": [
+      "mtx",
+      "dm3"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "DM4",
+    "years": "2004",
+    "milled_by": "Dye",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "dmevo"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "DM4 Shocktech",
+    "years": "2004",
+    "milled_by": "Shocktech",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "A separate marker from the DM5 Shocktech, not one milling across both years. Called the only private-label DM4/DM5 in the MCB history, though a Dark DM4 is also listed elsewhere. Pictured: blue, with \"Shocktech\" and the ST logo milled into the side of the body and a Shocktech ASA.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": [
+      "dm4-shocktech-left"
+    ]
+  },
+  {
+    "marker": "dm",
+    "name": "DM5 Shocktech",
+    "years": "2005",
+    "milled_by": "Shocktech",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "A separate marker from the DM4 Shocktech. Large ST logo milled into the rear of the body, with Shocktech feedneck, trigger and ASA. Pictured: matte black with silver accents.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": [
+      "dm5-shocktech-right"
+    ]
+  },
+  {
+    "marker": "dm",
+    "name": "Dark DM4",
+    "years": "2004",
+    "milled_by": "Warped Sportz",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "dmevo"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "DM5",
+    "years": "2005",
+    "milled_by": "Dye",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": false,
+    "note": "",
+    "sources": [
+      "dmevo"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "Ironmen Matrix",
+    "years": "2002",
+    "milled_by": "Gen-E / Duane Parsons",
+    "quantity": "~100–125",
+    "confidence": "insider",
+    "rare": true,
+    "note": "Dead air chamber milled off; shield and \"Ironmen Los Angeles\" milled; red/black. Figure from the designers.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": [],
+    "image_search": "Ironmen Matrix Gen-E"
+  },
+  {
+    "marker": "dm",
+    "name": "Aardvark Tequila / Tequila Sunrise",
+    "years": "2001–02",
+    "milled_by": "Aardvark",
+    "quantity": "~25 each",
+    "confidence": "consensus",
+    "rare": true,
+    "note": "Windows milled around the drivetrain chamber.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "KAPP Matrix",
+    "years": "2001–02",
+    "milled_by": "KAPP",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "Shocktech Matrix (Airtech era)",
+    "years": "2001–02",
+    "milled_by": "Shocktech",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Image and Trauma team guns.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "FreeFlow 2004 (Dye bodies)",
+    "years": "2004",
+    "milled_by": "FreeFlow",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "Very limited, new non-Trauma milling.",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  },
+  {
+    "marker": "dm",
+    "name": "FreeFlow Lockout / Demonic team guns",
+    "years": "2002–03",
+    "milled_by": "FreeFlow",
+    "quantity": "—",
+    "confidence": "unknown",
+    "rare": true,
+    "note": "",
+    "sources": [
+      "mtx"
+    ],
+    "photos": []
+  }
+]

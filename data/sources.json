@@ -1,0 +1,778 @@
+{
+  "lib": {
+    "label": "Intimidator Library",
+    "url": "https://www.pbnation.com/showthread.php?t=1853196"
+  },
+  "lopez": {
+    "label": "Lopez Intimidator collection",
+    "url": "https://www.pbnation.com/showthread.php?t=3806666"
+  },
+  "gen3": {
+    "label": "Rippers & Gen 2 history",
+    "url": "https://www.pbnation.com/showthread.php?t=3500085"
+  },
+  "gz": {
+    "label": "GZ team gun thread",
+    "url": "https://www.pbnation.com/showthread.php?t=4026153"
+  },
+  "flame": {
+    "label": "Flame Intimidator thread",
+    "url": "https://www.pbnation.com/showthread.php?t=4853105"
+  },
+  "proto": {
+    "label": "Prototype Ripper sale",
+    "url": "https://www.pbnation.com/showthread.php?t=825213"
+  },
+  "dragon12": {
+    "label": "Dragon 1 of 12 thread",
+    "url": "https://www.pbnation.com/showthread.php?t=3618019"
+  },
+  "angels": {
+    "label": "Complete list of production Angels",
+    "url": "https://www.pbnation.com/showthread.php?t=3278070"
+  },
+  "apollo": {
+    "label": "Apollo identification",
+    "url": "https://www.pbnation.com/showthread.php?t=297816"
+  },
+  "apollo2": {
+    "label": "Apollo LCD sale",
+    "url": "https://www.pbnation.com/showthread.php?t=5550810"
+  },
+  "jd": {
+    "label": "Joy Division LCD thread",
+    "url": "https://www.pbnation.com/showthread.php?t=5124097"
+  },
+  "faq": {
+    "label": "AngelFAQ",
+    "url": "https://angelfaq.com/"
+  },
+  "ad": {
+    "label": "MCB 2000 A.D. thread",
+    "url": "https://www.mcarterbrown.com/forum/buy-sell-trade/rare-old-guns/512650-2000-a-d-lcd-angel-for-sale"
+  },
+  "pbv": {
+    "label": "Paintball Vault: Angel LCD",
+    "url": "https://www.pbvault.com/models/angel-lcd"
+  },
+  "aka": {
+    "label": "AKA Mill Patterns guide",
+    "url": "https://www.pbnation.com/showthread.php?t=4069005"
+  },
+  "bb": {
+    "label": "Bonebrake Excal count",
+    "url": "https://www.pbnation.com/showthread.php?t=3872827"
+  },
+  "jmj": {
+    "label": "JMJ Featherlite pricing",
+    "url": "https://www.pbnation.com/showthread.php?t=144847"
+  },
+  "sfl": {
+    "label": "JMJ Super Featherlite sale",
+    "url": "https://www.pbnation.com/showthread.php?t=4096168"
+  },
+  "haywood": {
+    "label": "MCB Haywood's Guns",
+    "url": "https://www.mcarterbrown.com/forum/paintball-news-aa/collectors-corner/8207-haywood-s-guns"
+  },
+  "rollout": {
+    "label": "MCB Rollout Viking thread",
+    "url": "https://mcarterbrown.com/forum/paintball-news-aa/ask-the-experts/what-s-it-worth/322672-aka-rollout-viking"
+  },
+  "hl": {
+    "label": "Highlander sale",
+    "url": "https://www.pbnation.com/showthread.php?t=3520743"
+  },
+  "zd": {
+    "label": "ZDSPB Shocker Sport PL guide",
+    "url": "http://www.zdspb.com/tech/mguide/shockersport/pl.html"
+  },
+  "planet": {
+    "label": "Planet Shocker thread",
+    "url": "https://www.pbnation.com/showthread.php?t=3708577"
+  },
+  "sft": {
+    "label": "SFT private label list",
+    "url": "https://www.pbnation.com/showthread.php?t=2852712"
+  },
+  "shist": {
+    "label": "History of the Shocker",
+    "url": "https://www.pbnation.com/showthread.php?t=1590336"
+  },
+  "wp03": {
+    "label": "Warpig '03 Shocker review",
+    "url": "https://www.warpig.com/paintball/technical/paintguns/smartparts/shocker03/index.shtml"
+  },
+  "mtx": {
+    "label": "MCB Classic Matrix history",
+    "url": "https://mcarterbrown.com/forum/paintball-news-aa/the-armory/dye/333054-the-classic-matrix-c-2000-2004-a-brief-history"
+  },
+  "dmevo": {
+    "label": "Evolution of the Dye Matrix",
+    "url": "https://www.pbnation.com/showthread.php?t=3693410"
+  },
+  "dm3": {
+    "label": "DM3 naming thread",
+    "url": "https://www.pbnation.com/showthread.php?t=2524642"
+  },
+  "egogal": {
+    "label": "Rare & limited Ego gallery",
+    "url": "https://www.pbnation.com/showthread.php?t=2812059"
+  },
+  "bdman": {
+    "label": "Circuit board manuals thread",
+    "url": "https://www.pbnation.com/showthread.php?t=2195740"
+  },
+  "bdult": {
+    "label": "Ultimate circuit board thread",
+    "url": "https://www.pbnation.com/showthread.php?t=2184717"
+  },
+  "bdtypes": {
+    "label": "Various board types and what they do",
+    "url": "https://www.pbnation.com/showthread.php?t=1453659"
+  },
+  "zdsw": {
+    "label": "ZDSPB microswitch fitment list",
+    "url": "http://www.zdspb.com/store/elect_switches.html"
+  },
+  "ecx": {
+    "label": "ECX Intimidator with Gen 2 Tadao board",
+    "url": "https://www.pbnation.com/showthread.php?t=5997155"
+  },
+  "infam": {
+    "label": "Tadao Infamous board (Blast Legacy)",
+    "url": "https://www.blastlegacy.com/tadao-infamous-board.html"
+  },
+  "timbolt": {
+    "label": "Intimidator bolt comparison",
+    "url": "https://www.paintballforum.com/threads/intimidator-bolt.133410/"
+  },
+  "orangetim": {
+    "label": "Orange Procheck Alias bolt",
+    "url": "https://ansgear.com/orange-procheck-alias-intimidator-bolt/"
+  },
+  "aplus": {
+    "label": "A Plus Gen 3 Intimidator bolt",
+    "url": "https://www.fivestarpbtech.com/products/a-plus-anodizing-gen-3-intimidator-bolt"
+  },
+  "timupf": {
+    "label": "Intimidator upgrades (paintballforum)",
+    "url": "https://www.paintballforum.com/threads/intimidator-upgrades-still-under-construction.71836/"
+  },
+  "timupt": {
+    "label": "Timmy upgrade thread",
+    "url": "https://www.paintballforum.com/threads/timmy-upgrade-thread.76804/"
+  },
+  "armory": {
+    "label": "Armory Paintball sale (Shocktech Timmy parts, PBK bolt)",
+    "url": "https://www.pbnation.com/showthread.php?t=3518433"
+  },
+  "stfeed": {
+    "label": "Shocktech Alias clamping feedneck",
+    "url": "https://www.e-paintball.com/product/shocktech-alias-intimidator-clamping-feed-neck/"
+  },
+  "stfeed2": {
+    "label": "Shocktech 2k2 Intimidator clamping feedneck",
+    "url": "https://wc-marker.com/parts/feed-neck/"
+  },
+  "magsale": {
+    "label": "Automags.org parts sale (CP and stovetop Timmy necks)",
+    "url": "https://www.automags.org/forums/forum/classifieds-forums-buy-sell-trade/misc-paintball-items/124862-f-s-t-angel-frame-valves-rails-blue-parts-45k-flatline-tons-of-mag-parts"
+  },
+  "aliasparts": {
+    "label": "Gen 3 Alias parts sale (Hybrid adjustable ram cap)",
+    "url": "https://www.pbnation.com/showthread.php?t=4659097"
+  },
+  "etek3": {
+    "label": "Official Etek 3 upgrade thread (Ego 05/06 parts)",
+    "url": "https://www.pbnation.com/showthread.php?t=3434546"
+  },
+  "ego56parts": {
+    "label": "05/06 Ego parts & rare Shaft barrel",
+    "url": "https://www.pbnation.com/showthread.php?t=4039092"
+  },
+  "egopkg": {
+    "label": "Ego 5/6 package (DART bolt, Hybrid ram cap)",
+    "url": "https://www.pbnation.com/showthread.php?t=4603185"
+  },
+  "egomanuals": {
+    "label": "Download Ego manuals",
+    "url": "https://www.pbnation.com/showthread.php?t=1660163"
+  },
+  "sawyer": {
+    "label": "SawyerPB Planet Eclipse parts store",
+    "url": "https://www.pbnation.com/showthread.php?t=4074843"
+  },
+  "p8ego": {
+    "label": "Ego spares (Hush, Cure 2, Kila)",
+    "url": "https://p8ntballer-forums.com/threads/ego-spares-ups.94086/"
+  },
+  "angtrig": {
+    "label": "Angel LCD feedneck & IR3 trigger",
+    "url": "https://www.pbnation.com/showthread.php?t=5907026"
+  },
+  "angfly2": {
+    "label": "Angel IR3 Fly: what it needs",
+    "url": "https://www.pbnation.com/showthread.php?t=2401414"
+  },
+  "angguy": {
+    "label": "The Angel Guy (Predator boards, rams)",
+    "url": "https://www.theangelguy.com/"
+  },
+  "angry": {
+    "label": "Angel IR3 repair (Angry board)",
+    "url": "https://www.pbnation.com/showthread.php?t=3993932"
+  },
+  "enoch": {
+    "label": "Enoch Angel LCD–G7 Fly board",
+    "url": "https://enochpaintball.com/product/angel-lcd-g7fly-board/"
+  },
+  "dmulparts": {
+    "label": "DM4/5/C UL frame, bolt kits, boards sale",
+    "url": "https://www.pbnation.com/showthread.php?t=4095111"
+  },
+  "mtxparts": {
+    "label": "Matrix parts: UL frame, Toxic, Tadao, FreeFlow",
+    "url": "https://www.pbnation.com/showthread.php?t=3494308"
+  },
+  "harju": {
+    "label": "Harjukewm's Matrix parts liquidation",
+    "url": "https://www.pbnation.com/showthread.php?t=3695743"
+  },
+  "dm3parts": {
+    "label": "DM3 and Gen-E Matrix partouts",
+    "url": "https://www.pbnation.com/showthread.php?t=3125018"
+  },
+  "mtxup": {
+    "label": "Matrix upgrade thread (paintballforum)",
+    "url": "https://www.paintballforum.com/threads/matrix-upgrade-thread.83639/"
+  },
+  "zdlower": {
+    "label": "ZDSPB Shocker lower circuit boards",
+    "url": "http://www.zdspb.com/tech/mguide/shockersft/parts_frame_lowerboard.html"
+  },
+  "shparts": {
+    "label": "150+ SFT/NXT Shocker parts sale",
+    "url": "https://www.pbnation.com/showthread.php?t=3723399"
+  },
+  "krooked": {
+    "label": "Krooked Edge Shocker parts sale",
+    "url": "https://www.pbnation.com/showthread.php?t=4595849"
+  },
+  "shframes": {
+    "label": "Best Shocker upgrades: frames",
+    "url": "https://shocker-owners.forumotion.com/t19-what-are-the-best-shocker-upgrades"
+  },
+  "tm40": {
+    "label": "TM40 tribute Shocker builds",
+    "url": "https://www.pbnation.com/showthread.php?t=6020133"
+  },
+  "akaboard": {
+    "label": "What board for an Excalibur or Viking",
+    "url": "https://www.pbnation.com/showthread.php?t=5727906"
+  },
+  "akaman04": {
+    "label": "2003–04 Excalibur/Viking manual (PDF)",
+    "url": "https://pbmanuals.com/downloads/AKA_Excalibur_Viking.pdf"
+  },
+  "zp_base": {
+    "label": "ZDSPB: Base model Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_base.html"
+  },
+  "zp_octane": {
+    "label": "ZDSPB: Octane Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_octane.html"
+  },
+  "zp_nasty": {
+    "label": "ZDSPB: Nasty Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_nasty.html"
+  },
+  "zp_strange": {
+    "label": "ZDSPB: Strange Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_strange.html"
+  },
+  "zp_shocktech": {
+    "label": "ZDSPB: Shocktech Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_shocktech.html"
+  },
+  "zp_toxic": {
+    "label": "ZDSPB: Toxic Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_toxic.html"
+  },
+  "zp_dynasty": {
+    "label": "ZDSPB: Dynasty Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_dynasty.html"
+  },
+  "zp_dynasty06": {
+    "label": "ZDSPB: 06 Dynasty Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_dynasty06.html"
+  },
+  "zp_tonton": {
+    "label": "ZDSPB: Tonton Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_tonton.html"
+  },
+  "zp_dark": {
+    "label": "ZDSPB: Dark Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_dark.html"
+  },
+  "zp_hybrid": {
+    "label": "ZDSPB: Hybrid Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_hybrid.html"
+  },
+  "zp_freeflow": {
+    "label": "ZDSPB: Freeflow Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_freeflow.html"
+  },
+  "zp_dynasty06waffle": {
+    "label": "ZDSPB: Waffle 06 Dynasty Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_dynasty06waffle.html"
+  },
+  "zp_gmax": {
+    "label": "ZDSPB: G-Max Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_gmax.html"
+  },
+  "zp_strange04": {
+    "label": "ZDSPB: Pre-Cup Strange Shocker SFT",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/pl_strange04.html"
+  },
+  "zn_base": {
+    "label": "ZDSPB: Base model Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_base.html"
+  },
+  "zn_nd": {
+    "label": "ZDSPB: Naughty Dogs Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_nd.html"
+  },
+  "zn_evil": {
+    "label": "ZDSPB: Evil Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_evil.html"
+  },
+  "zn_rl": {
+    "label": "ZDSPB: Russian Legion Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_rl.html"
+  },
+  "zn_tremor": {
+    "label": "ZDSPB: Tremor Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_tremor.html"
+  },
+  "zn_dynasty": {
+    "label": "ZDSPB: Dynasty Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_dynasty.html"
+  },
+  "zn_shocktech": {
+    "label": "ZDSPB: Shocktech Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_shocktech.html"
+  },
+  "zn_hybrid": {
+    "label": "ZDSPB: Hybrid Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_hybrid.html"
+  },
+  "zn_octane": {
+    "label": "ZDSPB: Octane Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_octane.html"
+  },
+  "zn_tonton": {
+    "label": "ZDSPB: Tonton Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_tonton.html"
+  },
+  "zn_nasty": {
+    "label": "ZDSPB: Nasty Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_nasty.html"
+  },
+  "zn_strange": {
+    "label": "ZDSPB: Strange Shocker NXT",
+    "url": "https://www.zdspb.com/tech/mguide/shockernxt/pl_strange.html"
+  },
+  "ir3man": {
+    "label": "WDP Angel IR3 operator's manual (PDF, archived copy)",
+    "url": "docs/angel-ir3-manual.pdf"
+  },
+  "angnenja": {
+    "label": "NenjaBen relocated-LPR IR3 build (Lasoya IR3 thread)",
+    "url": "https://www.pbnation.com/showthread.php?t=3634447"
+  },
+  "zdor": {
+    "label": "ZDSPB o-ring information & Smart Parts/Matrix diagrams",
+    "url": "https://www.zdspb.com/tech/misc/resources/orings.html"
+  },
+  "zdtrb": {
+    "label": "ZDSPB Shocker SFT leak troubleshooting",
+    "url": "http://www.zdspb.com/tech/mguide/shockersft/trouble_pneumatics.html"
+  },
+  "zdmani": {
+    "label": "ZDSPB Shocker SFT manifold leak troubleshooting",
+    "url": "http://www.zdspb.com/tech/mguide/shockersft/trouble_manifoldleak.html"
+  },
+  "zdbreech": {
+    "label": "ZDSPB Shocker SFT breech (SFT o-ring)",
+    "url": "http://www.zdspb.com/tech/mguide/shockersft/parts_body_breech.html"
+  },
+  "bl1man": {
+    "label": "Bob Long Gen 1 Intimidator manual (PDF)",
+    "url": "https://www.orings-online.net/documents/manuals/bob_long/Gen1_Manual.pdf"
+  },
+  "bl2k2man": {
+    "label": "Bob Long 2K2 / GZ / Dragon / Ripper manual (PDF)",
+    "url": "https://pbmanuals.com/downloads/159_Bob_Long_Bob_Long_2k2_Manual_ENG.pdf"
+  },
+  "blaliasman": {
+    "label": "Bob Long 2005 Alias operator's manual (PDF)",
+    "url": "https://pbmanuals.com/downloads/160_Bob_Long_Bob_Long_Alias_Manual_ENG.pdf"
+  },
+  "pstimmy": {
+    "label": "NPS Intimidator schematic (PDF)",
+    "url": "https://www.paintballsolutions.com/pdf/schematics/intimidators/intimidator_fullversion.pdf"
+  },
+  "monkey": {
+    "label": "Oringmonkey Gen 3 kit (112 in place of 015 U-cup)",
+    "url": "https://oringmonkeyorings.com/boblong-gen3-intimidator-oring-kit"
+  },
+  "sleeve112": {
+    "label": "2K2 ram sleeve o-ring: 015 vs 112",
+    "url": "https://www.pbnation.com/showthread.php?t=3313657"
+  },
+  "angor": {
+    "label": "Angel LCD o-ring size list",
+    "url": "https://www.pbnation.com/showthread.php?t=4344393"
+  },
+  "angsb": {
+    "label": "Angel SB o-ring sizes (materials and durometers)",
+    "url": "https://www.pbnation.com/showthread.php?t=5135065"
+  },
+  "angled": {
+    "label": "WDP Angel LED owner's manual (PDF)",
+    "url": "https://pbmanuals.com/downloads/142_Angel_Angel_LED_Manual_ENG.pdf"
+  },
+  "ego05man": {
+    "label": "Eclipse Ego 05 manual (PDF)",
+    "url": "https://paintball.tippmannparts.com/diagrams/Planet%20Eclipse%20Ego%2005%20Manual.pdf"
+  },
+  "ego06man": {
+    "label": "Eclipse Ego 06 manual (PDF)",
+    "url": "https://paintball.tippmannparts.com/diagrams/Planet%20Eclipse%20Ego%2006%20Manual.pdf"
+  },
+  "egochart": {
+    "label": "Eclipse Ego manual o-ring size chart (p. 61)",
+    "url": "https://www.manualslib.com/manual/2173501/Eclipse-Ego.html?page=61"
+  },
+  "dmsticky": {
+    "label": "DM4/DM5/Proto Matrix o-ring chart",
+    "url": "https://www.pbnation.com/showthread.php?t=2260299"
+  },
+  "dm4man": {
+    "label": "Dye DM4 owner's manual troubleshooting",
+    "url": "https://manuals.online/dye/paintball-equipment/dm4/user-manual/1n1so"
+  },
+  "bl360": {
+    "label": "Bob Long 360° inline regulator maintenance guide (PDF, archived copy)",
+    "url": "docs/bob-long-360-inline-reg.pdf"
+  },
+  "blasthole": {
+    "label": "Blast hole mod by Juit & Cheechhydros",
+    "url": "https://www.pbnation.com/showthread.php?t=3479830"
+  },
+  "rl18": {
+    "label": "Seller listing: 18 Russian Legions made in 2006",
+    "url": "https://www.ecrater.com/p/1034049/bob-long-intimidator-russian-legion"
+  },
+  "gen3man": {
+    "label": "Bob Long 2005 Gen 3 operator's manual (A-Bomb, Dark, Ripper 2 / 2.5)",
+    "url": "https://manualmachine.com/boblong/gen3/1965008-user-manual"
+  },
+  "tmwt": {
+    "label": "Intimidator gun weights (NIB, with reg, no barrel)",
+    "url": "https://www.pbnation.com/showthread.php?t=809211"
+  },
+  "tm2k5": {
+    "label": "The how-to-2K5 your gun guide",
+    "url": "https://www.pbnation.com/showthread.php?t=947933"
+  },
+  "tmgas": {
+    "label": "Bob Long's gas-up procedure (Intimidator FAQ thread)",
+    "url": "https://www.pbnation.com/showthread.php?p=640997#post640997"
+  },
+  "zdidx": {
+    "label": "ZDSPB Shocker SFT tech index",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/index.html"
+  },
+  "zdfire": {
+    "label": "ZDSPB firing assembly (bolts, guides, cans)",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/parts_body_firingassembly.html"
+  },
+  "zdsol": {
+    "label": "ZDSPB solenoids & manifolds",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/parts_solenoid_solenoid.html"
+  },
+  "zdspring": {
+    "label": "ZDSPB spring bolt mod",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/adj_springmod.html"
+  },
+  "zdflip": {
+    "label": "ZDSPB flipped microswitch mod",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/adj_flippedswitch.html"
+  },
+  "zdndz": {
+    "label": "ZDSPB setting the NDZ adjustable guide",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/adj_boltguide.html"
+  },
+  "zdelec": {
+    "label": "ZDSPB setting electronics & pressure",
+    "url": "https://www.zdspb.com/tech/mguide/shockersft/adj_electronics.html"
+  },
+  "spring2": {
+    "label": "Spring Mod v2",
+    "url": "https://www.pbnation.com/showthread.php?t=2953752"
+  },
+  "ipr1": {
+    "label": "IPR mod walk-through",
+    "url": "https://www.pbnation.com/showthread.php?t=3380873"
+  },
+  "ipr2": {
+    "label": "Machined IPR mod v2.0",
+    "url": "https://www.pbnation.com/showthread.php?t=3407948"
+  },
+  "svent": {
+    "label": "Solenoid air vent mod",
+    "url": "https://www.pbnation.com/showthread.php?t=3598661"
+  },
+  "sveff": {
+    "label": "Making a Shocker more efficient",
+    "url": "https://www.pbnation.com/showthread.php?t=3786294"
+  },
+  "shegoinfo": {
+    "label": "Shego information thread",
+    "url": "https://www.pbnation.com/showthread.php?t=4092506"
+  },
+  "shegobuild": {
+    "label": "Shego build thread",
+    "url": "https://www.pbnation.com/showthread.php?t=3999454"
+  },
+  "shbuild": {
+    "label": "How to build your own Shocker",
+    "url": "https://www.pbnation.com/showthread.php?t=3978758"
+  },
+  "shluxe": {
+    "label": "Shocker to shoot like a Luxe",
+    "url": "https://www.pbnation.com/showthread.php?t=3615623"
+  },
+  "nummech": {
+    "label": "Nummech Lobe LP bolt guide",
+    "url": "http://www.nummech.com/prod_item_shockerlpguide_lobe.html"
+  },
+  "spvent": {
+    "label": "SP Air Vent manifold manual",
+    "url": "https://paintball.tippmannparts.com/diagrams/Smart%20Parts%20Shocker%20Manifold%20Manual.pdf"
+  },
+  "juit": {
+    "label": "Juit mods review",
+    "url": "https://www.pbnation.com/showthread.php?t=3713961"
+  },
+  "lphose": {
+    "label": "LP hose mod on a Species",
+    "url": "https://www.pbnation.com/showthread.php?t=3485311"
+  },
+  "timcompat": {
+    "label": "Gen 1/2/3 to Gen 4 parts compatibility",
+    "url": "https://www.pbnation.com/showthread.php?t=1366959"
+  },
+  "timbarb": {
+    "label": "Intimidator hose, barbs and washers",
+    "url": "https://www.pbnation.com/showthread.php?t=5953295"
+  },
+  "timup": {
+    "label": "Answers to \"what upgrades should I get?\"",
+    "url": "https://www.pbnation.com/showthread.php?t=760676"
+  },
+  "timfaq": {
+    "label": "Intimidator FAQ / settings links",
+    "url": "https://www.pbnation.com/showthread.php?amp=&page=2&t=26282"
+  },
+  "egofaq": {
+    "label": "Ego help and FAQ",
+    "url": "https://www.pbnation.com/showthread.php?t=2548786"
+  },
+  "egonoqev": {
+    "label": "Ego5/6 no-QEV mod",
+    "url": "https://www.pbnation.com/showthread.php?t=3536463"
+  },
+  "egoremodel": {
+    "label": "Remodel 05 Ego (barbs for QEVs)",
+    "url": "https://www.pbnation.com/showthread.php?page=2&t=3863864"
+  },
+  "egoqevm": {
+    "label": "05 Ego QEV maintenance",
+    "url": "https://www.pbnation.com/showthread.php?t=1893194"
+  },
+  "egonoidfix": {
+    "label": "Ego solenoid repair",
+    "url": "https://www.pbnation.com/showthread.php?t=3511537"
+  },
+  "egoetek": {
+    "label": "Etek solenoid in Ego 5/6",
+    "url": "https://www.pbnation.com/showthread.php?t=3890900"
+  },
+  "ego06noid": {
+    "label": "Solenoid for Ego 06 / SL66",
+    "url": "https://www.pbnation.com/showthread.php?t=5259802"
+  },
+  "egolv2": {
+    "label": "TWSTR x SLAE LV2 solenoid kit",
+    "url": "https://committedpaintball.com/products/twstr-x-slae-ego-05-08-sl74-sl8r-to-lv2-solenoid-conversion-kit"
+  },
+  "egomcb": {
+    "label": "MCB: building an 05–08 Ego in 2025",
+    "url": "https://mcarterbrown.com/forum/paintball-news-aa/the-armory/eclipse/626957-is-it-worth-building-an-05-08-ego-in-2025"
+  },
+  "egomcb2": {
+    "label": "MCB: 06 Ego fix",
+    "url": "https://mcarterbrown.com/forum/paintball-news-aa/the-armory/eclipse/536785-06-ego-fix"
+  },
+  "egocompat": {
+    "label": "Ego compatibility",
+    "url": "https://www.pbnation.com/showthread.php?t=5276658"
+  },
+  "angir3": {
+    "label": "Dark Angel IR3 mods",
+    "url": "https://www.pbnation.com/showthread.php?t=1555562"
+  },
+  "angera": {
+    "label": "DIY ERA LPR/LP mod for HP Angels",
+    "url": "https://www.pbnation.com/showthread.php?t=2508133"
+  },
+  "angff": {
+    "label": "FreeFlow ERA mod how-to",
+    "url": "https://www.pbnation.com/showthread.php?t=2357588"
+  },
+  "anglcdlp": {
+    "label": "2k3 Angel LCD on low pressure",
+    "url": "https://www.pbnation.com/showthread.php?t=2262602"
+  },
+  "angvol": {
+    "label": "Angel LCD pressure / volumizer",
+    "url": "https://www.pbnation.com/showthread.php?t=5568842"
+  },
+  "angmagno": {
+    "label": "Angel IR3 mods (Magno mod)",
+    "url": "https://www.pbnation.com/showthread.php?t=3939355"
+  },
+  "angbone": {
+    "label": "Bonebrake Angel mods (Warpig, 2003)",
+    "url": "https://www.warpig.com/paintball/articles/pressreleases/013003bone.shtml"
+  },
+  "angfly": {
+    "label": "True low-pressure LCD Fly project",
+    "url": "https://www.pbnation.com/showthread.php?t=4004346"
+  },
+  "angpmr": {
+    "label": "Virtue PMR rail conversion for Angels",
+    "url": "https://www.pbnation.com/showthread.php?t=3997753"
+  },
+  "mtxuber": {
+    "label": "Uber sticky Matrix info",
+    "url": "https://www.pbnation.com/showthread.php?t=1379303"
+  },
+  "dmmod": {
+    "label": "The Ultimate (DM bolt) Mod Thread",
+    "url": "https://www.pbnation.com/showthread.php?t=1277166"
+  },
+  "dmup5": {
+    "label": "DM5 upgradeability",
+    "url": "https://www.pbnation.com/showthread.php?t=3140688"
+  },
+  "dmqev": {
+    "label": "QEV mod for DM/Proto/Matrix",
+    "url": "https://www.pbnation.com/showthread.php?t=916331"
+  },
+  "dm4faq": {
+    "label": "DM4/5 FAQ",
+    "url": "https://www.pbnation.com/showthread.php?t=660593"
+  },
+  "dm4parts": {
+    "label": "DM4 upgrade/part thread",
+    "url": "https://www.pbnation.com/showthread.php?t=603603"
+  },
+  "dm5lpr": {
+    "label": "How to adjust a DM5 LPR",
+    "url": "https://www.pbnation.com/showthread.php?t=1285192"
+  },
+  "akaguide": {
+    "label": "Complete guide: AKA Viking",
+    "url": "https://www.pbnation.com/showthread.php?t=364531"
+  },
+  "akamanual": {
+    "label": "AKA Excalibur/Viking manual (PDF)",
+    "url": "https://pbmanuals.com/downloads/706_AKA_AKA_Excaliber_Viking_Manual_ENG.pdf"
+  },
+  "akaebisu": {
+    "label": "Tadao Ebisu AKA board manual",
+    "url": "https://pbmanuals.com/downloads/749_Tadao_Tadao_Ebisu_Series_AKA_USB_Board_For_the_AKA_Viking_and_Excalibur_ENG.pdf"
+  },
+  "akaup": {
+    "label": "Viking upgrades/parts (Automags.org)",
+    "url": "https://automags.org/forums/forum/automag-owners-forums/paintball-talk/49819-viking-upgrades-parts?106718-Viking-upgrades-parts="
+  },
+  "mantis05": {
+    "label": "2005 Team Mantis Ego sale",
+    "url": "https://www.pbnation.com/showthread.php?t=5576906"
+  },
+  "mantis06": {
+    "label": "2006 Mantis Ego sale",
+    "url": "https://www.pbnation.com/showthread.php?t=2574211"
+  },
+  "mantis1": {
+    "label": "Mantis, Nexus and XSV thread",
+    "url": "https://www.pbnation.com/showthread.php?t=1166882"
+  },
+  "mantis30": {
+    "label": "Mint/lime Mantis Ego sale",
+    "url": "https://www.pbnation.com/showthread.php?t=3642322"
+  },
+  "redjin": {
+    "label": "RedJin's Ego collection",
+    "url": "https://www.pbnation.com/showthread.php?t=5834049"
+  },
+  "xsv0506": {
+    "label": "XSV Ego 05/06 thread",
+    "url": "https://www.pbnation.com/showthread.php?t=3623092"
+  },
+  "sl66b": {
+    "label": "Bushwhacker SL66 thread",
+    "url": "https://www.pbnation.com/showthread.php?t=3975378"
+  },
+  "maniac": {
+    "label": "Maniac Ego review",
+    "url": "https://www.pbnation.com/reviews/products/74/planet_eclipse_maniac_ego/"
+  },
+  "slreg": {
+    "label": "SL owners registry",
+    "url": "https://viperpb.proboards.com/thread/38/sl-owners-group-version-1"
+  },
+  "p8xsv": {
+    "label": "XSV Ego 06 sale thread",
+    "url": "https://p8ntballer.com/threads/ego-06-xsv-set-up-f-s.29683/"
+  },
+  "pbv05": {
+    "label": "Paintball Vault: 05 Ego",
+    "url": "https://www.pbvault.com/models/05-ego"
+  },
+  "nexus": {
+    "label": "Paintball Vault: Nexus Ego",
+    "url": "https://www.pbvault.com/products/nexus-ego"
+  },
+  "sl66k": {
+    "label": "Krypton Ice SL66 listing",
+    "url": "https://www.pbvault.com/products/xsv-sl66-ego-1"
+  },
+  "blog05": {
+    "label": "Planet Eclipse blog: the Ego lands",
+    "url": "http://eclipsehq.blogspot.com/2017/05/04-ego-has-landed.html"
+  },
+  "blog06": {
+    "label": "Ego model history",
+    "url": "https://specialopspaiintball.blogspot.com/2011/02/planet-eclipse-ego-china-pneumatic.html"
+  },
+  "turpid": {
+    "label": "MCB Turpid's collection",
+    "url": "https://mcarterbrown.com/forum/paintball-news-aa/collectors-corner/47048-turpid-s-collection"
+  }
+}
