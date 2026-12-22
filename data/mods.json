@@ -54,5 +54,6 @@
 {"markers":["quest"],"name":"Valve core replacement","type":"How-to","description":"One owner matched a broken Quest valve core to an automotive A/C core, part 2675 FJC (Volvo A/C), and reports it as a drop-in. Single report.","sources":["questpbn"]},
 {"markers":["quest"],"name":"FEP Snatchpin and aftermarket grips","type":"Part","description":"Snatchpin: tool-free bolt pin removal. Grips: Stinger Paintball Designs Viper, DarkSeoul and Crankwalk.","sources":["questpbn"]},
 {"markers":["alien"],"name":"Morph valve retrofit","type":"Mod","description":"The Morph valve from the Deception was also fitted to the Independence and the 2006 Remains, with owners reporting a noticeable drop in kick; an Autococker version was sold as a kit.","sources":["aliendec"]},
-{"markers":["macdev"],"name":"Factory manuals","type":"How-to","description":"MacDev still hosts the legacy manuals for the 2004, 2005 and 2006 Cyborgs.","sources":["mdsup"]}
+{"markers":["macdev"],"name":"Factory manuals","type":"How-to","description":"MacDev still hosts the legacy manuals for the 2004, 2005 and 2006 Cyborgs.","sources":["mdsup"]},
+{"markers":["icd"],"name":"ProMaster Underground Cylinder Assembly","type":"Part","description":"ICD upgrade: a new cylinder and ram with a quick exhaust valve (QEV) and hose barb. One of the most popular ProMaster upgrades.","sources":["icdpro"]}
 ]
